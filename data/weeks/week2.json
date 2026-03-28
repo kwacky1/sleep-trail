@@ -1,0 +1,141 @@
+{
+  "week": 2,
+  "name": "First Camp",
+  "theme": "Sleep Hygiene Basics",
+  "trailNarrative": "Your party has made it to the first proper campsite. The wagons circle up and it's time to set up a real camp — one that'll shelter you through the long nights ahead. A good camp isn't about luxury; it's about getting the fundamentals right. Darkness, coolness, quiet. The trail rewards those who prepare their resting place with care.",
+  "educationalBrief": "Your sleep environment is one of the most controllable factors in sleep quality, yet most people never optimise it. Three physical factors dominate: darkness (melatonin is suppressed by even dim light), temperature (your core body temperature needs to drop by about 1°C to initiate sleep, making a cool room of 18-19°C ideal), and noise (consistent low-frequency sound can mask disruptive noises, but intermittent sounds fragment sleep architecture).\n\nBeyond the physical environment, stimulus control is a cornerstone of Cognitive Behavioural Therapy for Insomnia (CBT-I). The principle is simple but powerful: your bed should be strongly associated with sleep and nothing else. When you scroll your phone, watch TV, or work in bed, your brain learns that bed is a place of alertness. Over time, this weakens the bed-sleep association and can contribute to conditioned insomnia.\n\nDevices deserve special attention. Blue light from screens suppresses melatonin production — research from Harvard and the University of Basel shows that even one hour of screen exposure before bed can delay melatonin onset by up to three hours. But it's not just the light; it's the cognitive stimulation. Social media, news, and messaging all activate your sympathetic nervous system, making the transition to sleep harder.",
+  "questions": [
+    {
+      "id": "w2q1",
+      "text": "What is the optimal bedroom temperature range for sleep?",
+      "choices": [
+        { "label": "A", "text": "22-24°C (72-75°F) — comfortably warm", "correct": false },
+        { "label": "B", "text": "18-19°C (65-67°F) — cool enough to lower core body temperature", "correct": true },
+        { "label": "C", "text": "15-16°C (59-61°F) — as cold as possible", "correct": false },
+        { "label": "D", "text": "Temperature doesn't meaningfully affect sleep quality", "correct": false }
+      ],
+      "explanation": "Sleep onset requires a drop in core body temperature of approximately 1°C. A bedroom temperature of 18-19°C (65-67°F) facilitates this thermoregulatory process. Walker highlights that a room too warm is one of the most common and overlooked barriers to sleep onset. Huberman recommends the same range and notes that warming extremities (socks or warm hands) while keeping the room cool accelerates the core temperature drop.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w2q2",
+      "text": "In sleep science, what is 'stimulus control'?",
+      "choices": [
+        { "label": "A", "text": "Using medication to control when you feel sleepy", "correct": false },
+        { "label": "B", "text": "Reducing all sensory input before bed (earplugs, eye mask, etc.)", "correct": false },
+        { "label": "C", "text": "Strengthening the association between your bed and sleep — bed is only for sleep", "correct": true },
+        { "label": "D", "text": "Controlling the amount of light stimulus in the evening", "correct": false }
+      ],
+      "explanation": "Stimulus control therapy, developed by Richard Bootzin, is one of the most effective components of CBT-I. The rules are straightforward: go to bed only when sleepy, use the bed only for sleep, leave the bed if you can't sleep within ~20 minutes, and return only when sleepy again. This retrains the brain to associate the bed with rapid sleep onset rather than wakefulness and frustration.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w2q3",
+      "text": "How significantly can blue light from screens affect melatonin production?",
+      "choices": [
+        { "label": "A", "text": "It has minimal effect — night mode solves the problem entirely", "correct": false },
+        { "label": "B", "text": "Even 1 hour of exposure can delay melatonin onset by up to 3 hours", "correct": true },
+        { "label": "C", "text": "It only matters if you use screens within 15 minutes of bed", "correct": false },
+        { "label": "D", "text": "Blue light affects mood but not melatonin specifically", "correct": false }
+      ],
+      "explanation": "Research from Harvard Medical School and the University of Basel demonstrates that exposure to blue-enriched light (460-480nm wavelength, abundant in phone and laptop screens) suppresses melatonin production and can delay its onset by up to 3 hours. Night mode filters reduce but do not eliminate this effect — and crucially, the cognitive stimulation from device content is an independent sleep disruptor that no colour filter addresses.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w2s1",
+      "title": "The Bedroom Makeover",
+      "narrative": "Your wagon has pulled into a sheltered valley — a perfect spot to set up a proper camp. The general store in the nearby settlement has supplies, but your budget and time are limited. You can only prioritise one major improvement to your sleeping quarters this week. The other travellers watch with interest to see what you'll choose.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Install blackout curtains and set the room to 18°C",
+          "effects": { "energy": 10, "willpower": 5, "sleepDebt": -1, "companions": { "focus": 2, "mood": 1 } },
+          "outcome": "You rig heavy canvas over the wagon opening and position the camp to catch the cool evening breeze. That night, the darkness is absolute and the air is crisp. You fall asleep faster than you have in weeks and wake feeling genuinely restored. Your companions notice you're sharper on the trail.",
+          "explanation": "Darkness and temperature are the two most impactful environmental factors for sleep. Blackout conditions allow full melatonin production, while a cool room (18-19°C) facilitates the core body temperature drop required for sleep onset. Addressing both simultaneously creates a compounding benefit that research consistently shows improves both sleep latency and sleep quality.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "Set up a phone charging station right next to the bed",
+          "effects": { "energy": -5, "willpower": -5, "sleepDebt": 1, "companions": { "focus": -2, "mood": -1 } },
+          "outcome": "With your phone within arm's reach, the temptation proves irresistible. You check 'one last thing' that turns into 45 minutes of scrolling. The screen glow fills your sleeping space, and notifications ping through the night. Morning comes too soon, and your eyes feel gritty and strained.",
+          "explanation": "Having your phone at bedside is one of the strongest predictors of poor sleep hygiene. It provides constant temptation for cognitive stimulation, exposes you to melatonin-suppressing light, and can fragment sleep with notifications. The proximity itself weakens the bed-sleep association that is central to stimulus control therapy.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Get a white noise machine for consistent background sound",
+          "effects": { "energy": 5, "willpower": 3, "sleepDebt": -0.5, "companions": { "focus": 1, "mood": 1 } },
+          "outcome": "The steady hum of the white noise fills your wagon, masking the sounds of the camp — crackling fires, distant conversations, the occasional horse whinny. You drift off more easily and wake less during the night. It's not a complete transformation, but the improvement is noticeable.",
+          "explanation": "Consistent low-frequency sound masks the intermittent environmental noises that fragment sleep. Research shows that white or pink noise can reduce sleep onset latency and decrease the number of arousals per night. It's particularly effective if you live in a noisy environment, though it addresses only one dimension of sleep hygiene.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Invest in fancy new sheets and a premium pillow",
+          "effects": { "energy": 2, "willpower": 0, "sleepDebt": 0, "companions": { "mood": 1, "focus": 0 } },
+          "outcome": "The new bedding feels luxurious — soft and inviting. You enjoy the sensation of climbing in, and there's a small psychological boost. But the underlying sleep issues remain: the room is still too warm, light creeps in, and your phone still buzzes on the nightstand.",
+          "explanation": "Comfortable bedding can provide a small subjective improvement in sleep satisfaction, but research shows it has minimal impact on measurable sleep architecture compared to darkness, temperature, and stimulus control. It's not a bad choice — just not where the biggest gains are. Prioritise the fundamentals first.",
+          "quality": "okay"
+        }
+      ]
+    },
+    {
+      "id": "w2s2",
+      "title": "The Evening Scroll",
+      "narrative": "The campfire has died to embers and the stars are out. It's 10pm — an hour before your target bedtime. Your hand drifts to your phone. 'Just checking one thing,' you tell yourself. The screen glows to life, and the trail ahead forks into familiar paths. Every traveller faces this moment. What you do next could determine how well you rest tonight.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15 minutes max, then the phone goes in another room",
+          "effects": { "energy": 3, "willpower": 3, "sleepDebt": -0.25, "companions": { "focus": 1, "mood": 1 } },
+          "outcome": "You set a timer, check what you need to check, and when the 15 minutes are up, you walk the phone to the supply wagon. Back in your bedroll, your mind begins to unwind. The brief exposure isn't ideal, but the hard boundary and physical separation from the device makes all the difference.",
+          "explanation": "A time-limited check with a hard physical boundary (phone in another room) is a practical, sustainable approach. The 15 minutes of light exposure is suboptimal but manageable, and the act of physically separating from the device breaks the scroll-to-sleep pipeline. Sustainability matters more than perfection.",
+          "quality": "good"
+        },
+        {
+          "label": "B",
+          "text": "Scroll until you feel tired — the phone will make you drowsy eventually",
+          "effects": { "energy": -10, "willpower": -5, "sleepDebt": 1.5, "companions": { "focus": -2, "mood": -1 } },
+          "outcome": "One thing leads to another. Social media, a news rabbit hole, a few videos. An hour passes, then ninety minutes. Your eyes sting but your brain is buzzing. When you finally put the phone down at 11:45pm, sleep doesn't come for another 30 minutes — your melatonin has been thoroughly suppressed.",
+          "explanation": "Screens don't make you drowsy — they make your eyes tired while simultaneously suppressing melatonin and activating your brain. The feeling of 'tired eyes' from screen fatigue is not the same as sleepiness. Walker's research shows that this pattern can delay sleep onset by over an hour and reduce REM sleep quality even after you do fall asleep.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Switch to night mode and limit yourself to 30 minutes",
+          "effects": { "energy": 0, "willpower": 0, "sleepDebt": 0.5, "companions": { "focus": 0, "mood": 0 } },
+          "outcome": "Night mode casts an amber glow over the screen. You browse for half an hour — less stimulating than the full blue blast, but your brain is still engaged. Sleep comes at a reasonable time, but you notice it takes a bit longer to drift off than on phone-free nights.",
+          "explanation": "Night mode reduces blue light emission by 40-60%, which helps — but it doesn't eliminate it, and more importantly, the cognitive stimulation of engaging with content is an independent sleep disruptor. It's a reasonable harm-reduction strategy, but not as effective as a clean device cutoff. The 30-minute boundary shows good self-regulation.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Enforce a strict no-phone-after-9pm rule",
+          "effects": { "energy": 8, "willpower": -3, "sleepDebt": -0.75, "companions": { "focus": 2, "mood": 0 } },
+          "outcome": "The phone went into the supply wagon at 9pm sharp. The last two hours of the evening are filled with reading by candlelight and quiet conversation. Sleep comes swiftly and deeply — the best night this week. But maintaining this rule every night takes real discipline, and you feel the pull of the screen throughout the evening.",
+          "explanation": "A 2-hour device-free buffer before bed is optimal for melatonin production and mental wind-down. Huberman recommends minimising bright artificial light in the last 2 hours before sleep. The challenge is willpower cost — strict rules are maximally effective but can feel punishing, which threatens long-term adherence. The best rule is one you can actually keep.",
+          "quality": "optimal"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "id": "w2c1",
+    "title": "Exile Your Phone",
+    "description": "Move your phone charger out of the bedroom for the entire week. If that's not possible (you use it as an alarm), place it across the room — far enough that you must physically get out of bed to reach it. This serves double duty: it removes the temptation of bedtime scrolling, and if you use it as an alarm, it forces you to stand up to silence it, making it harder to fall back into a snooze trap.",
+    "commitEffects": { "willpower": 5, "knowledge": 3 },
+    "deferEffects": { "willpower": -5 }
+  }
+}

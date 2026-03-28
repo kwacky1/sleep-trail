@@ -1,0 +1,141 @@
+{
+  "week": 3,
+  "name": "The River Crossing",
+  "theme": "Schedule & Consistency",
+  "trailNarrative": "The trail has led your party to a wide, fast-moving river. There is no bridge — you must ford it or be swept away. This is the moment that separates those who make it to Oregon from those who turn back. Consistency is your raft, regularity is your rope, and the current is every temptation to break your rhythm.",
+  "educationalBrief": "If there is a single principle that sleep science returns to again and again, it is this: regularity trumps duration. A 2023 study published in the journal Sleep, tracking over 60,000 participants, found that irregular sleepers had a 26% higher risk of all-cause mortality compared to regular sleepers — even after controlling for total sleep time. Your body doesn't just need enough sleep; it needs to know when sleep is coming.\n\nThe anchor of your circadian rhythm is your wake time, not your bedtime. Morning light exposure at a consistent time is the most powerful signal ('zeitgeber') your brain uses to set its internal clock. When you shift your wake time — especially by sleeping in on weekends — you create 'social jet lag': a mismatch between your biological clock and your social schedule that mimics the cognitive and metabolic effects of flying across time zones.\n\nThe practical implication is uncomfortable but clear: the single most impactful change most people can make is to keep a consistent wake time seven days a week, varying by no more than 30 minutes. This means resisting the lie-in on weekends, even after a short night. The discomfort of one groggy morning is far less damaging than the circadian disruption of a 2-3 hour weekend sleep shift. Your body will compensate by increasing sleep pressure, leading to deeper, more efficient sleep the following night.",
+  "questions": [
+    {
+      "id": "w3q1",
+      "text": "Research shows which factor is MORE important for long-term health outcomes?",
+      "choices": [
+        { "label": "A", "text": "Sleep duration — total hours matter most", "correct": false },
+        { "label": "B", "text": "Sleep regularity — consistent timing predicts lower mortality better than raw hours", "correct": true },
+        { "label": "C", "text": "Sleep onset latency — how quickly you fall asleep", "correct": false },
+        { "label": "D", "text": "Sleep efficiency — percentage of time in bed spent asleep", "correct": false }
+      ],
+      "explanation": "A landmark 2023 study in the journal Sleep analysing data from over 60,000 UK Biobank participants found that sleep regularity was a stronger predictor of all-cause mortality than sleep duration. Irregular sleepers showed 26% higher mortality risk. This finding has been replicated across multiple cohorts and aligns with the understanding that circadian disruption drives inflammation, metabolic dysfunction, and cardiovascular risk.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w3q2",
+      "text": "What is 'social jet lag'?",
+      "choices": [
+        { "label": "A", "text": "Fatigue caused by too much social interaction in the evening", "correct": false },
+        { "label": "B", "text": "The shift in sleep timing between workdays and free days — like flying across time zones weekly", "correct": true },
+        { "label": "C", "text": "Difficulty sleeping in new social environments, like a partner's house", "correct": false },
+        { "label": "D", "text": "The tiredness you feel after attending social events past your bedtime", "correct": false }
+      ],
+      "explanation": "Social jet lag, a term coined by researcher Till Roenneberg, describes the chronic misalignment between your biological clock and your social schedule. If you sleep midnight-8am on weekends but 11pm-6:30am on workdays, your 'midpoint of sleep' shifts by 1.5 hours — equivalent to flying from Brisbane to Perth and back every single week. Studies link social jet lag to obesity, depression, and cardiovascular disease.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w3q3",
+      "text": "What is the single most important time to keep consistent for circadian health?",
+      "choices": [
+        { "label": "A", "text": "Bedtime — it sets the start of your sleep cycle", "correct": false },
+        { "label": "B", "text": "Wake time — it anchors your circadian rhythm more powerfully than bedtime", "correct": true },
+        { "label": "C", "text": "Meal times — digestion drives the circadian clock", "correct": false },
+        { "label": "D", "text": "Exercise time — physical activity resets the body clock", "correct": false }
+      ],
+      "explanation": "Wake time, and specifically the light exposure that follows it, is the primary zeitgeber (time-giver) for your suprachiasmatic nucleus — the brain's master clock. Huberman emphasises that morning sunlight within 30-60 minutes of waking is the most powerful circadian signal available. Bedtime naturally follows from a consistent wake time as sleep pressure accumulates predictably.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w3s1",
+      "title": "Saturday Night Out",
+      "narrative": "Word comes down the trail: there's a barn dance at the next settlement, Saturday night. Your mates are going — music, good company, and a rare chance to let loose after a hard week of travel. You've kept a solid 10:30pm bedtime all week and your rhythm feels strong. The dance kicks off at 9pm. The river of social life pulls against the current of your sleep schedule.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Skip the dance entirely to protect your sleep schedule",
+          "effects": { "energy": 5, "willpower": 3, "sleepDebt": -0.5, "companions": { "mood": -2, "focus": 1 } },
+          "outcome": "You wave your mates off and settle into your bedroll at the usual time. Sleep is excellent — deep and restorative. But the next morning, hearing the stories and laughter from those who went, a familiar ache settles in. The trail is long and lonely without moments of joy.",
+          "explanation": "Rigid sleep protection maximises sleep quality but can erode social connection and quality of life. Research on loneliness shows it carries health risks comparable to smoking 15 cigarettes a day. The optimal sleep strategy must be sustainable and allow for occasional social flexibility — otherwise adherence collapses entirely.",
+          "quality": "okay"
+        },
+        {
+          "label": "B",
+          "text": "Go to the dance but leave by 11pm",
+          "effects": { "energy": 2, "willpower": 5, "sleepDebt": 0, "companions": { "mood": 1, "focus": 1 } },
+          "outcome": "You join the dance, enjoy two good hours of music and company, and slip out at 11pm with a wave. Back at camp by 11:15, you're in bed by 11:30 — only an hour off schedule. The social battery is recharged and sleep comes easily, buoyed by the evening's good mood.",
+          "explanation": "Setting a departure time in advance is a powerful strategy. You get the social benefits, limit the sleep disruption to a manageable 30-60 minutes, and maintain your self-efficacy around sleep decisions. This 'flexible consistency' approach is more sustainable than rigid rules.",
+          "quality": "good"
+        },
+        {
+          "label": "C",
+          "text": "Stay out late and sleep in on Sunday to recover",
+          "effects": { "energy": -5, "willpower": -5, "sleepDebt": 2, "companions": { "mood": 1, "focus": -2 } },
+          "outcome": "The dance is legendary — you don't leave till 1am. Sunday morning, you silence the alarm and sleep till 10:30. It feels glorious in the moment, but Sunday night you can't fall asleep until midnight. Monday morning hits like a freight wagon, and the whole week feels off-kilter.",
+          "explanation": "This is the classic social jet lag pattern. A 3-hour sleep-in shifts your circadian midpoint dramatically, creating the equivalent of flying across time zones. Walker's research shows that even a single weekend of this pattern measurably impairs Monday cognitive performance and can take 3-4 days to recover from fully.",
+          "quality": "poor"
+        },
+        {
+          "label": "D",
+          "text": "Stay out late but keep Sunday's alarm at the same time",
+          "effects": { "energy": -3, "willpower": 8, "sleepDebt": 0.5, "companions": { "mood": 2, "focus": 1 } },
+          "outcome": "You dance till midnight, crawl into bed at 12:30, and when the 7:30am alarm sounds — you honour it. Sunday morning is rough, no question. But by Sunday afternoon the sleep pressure is building beautifully, and Sunday night you fall asleep fast and deep. Monday morning feels completely normal.",
+          "explanation": "This is the optimal strategy for occasional late nights. By maintaining your wake time, you preserve circadian alignment and allow increased sleep pressure to self-correct the following night. The one short night is uncomfortable but the system recovers within 24 hours instead of cascading through the week. Huberman specifically recommends this approach.",
+          "quality": "optimal"
+        }
+      ]
+    },
+    {
+      "id": "w3s2",
+      "title": "The Lie-in Temptation",
+      "narrative": "Sunday morning. Rain drums steadily on the wagon canvas. Your alarm sounds at 7:30am — the same time as every other day this week. The bedroll is impossibly warm. Outside is grey, cold, and there's nowhere you need to be. Every fibre of your being says 'just a bit longer.' The river of habit meets the boulder of comfort.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Hit snooze three times and drift in and out for 45 minutes",
+          "effects": { "energy": -5, "willpower": -5, "sleepDebt": 0.5, "companions": { "focus": -2, "mood": -1 } },
+          "outcome": "Each snooze cycle pulls you into light sleep just long enough to be jarred awake again. After 45 minutes of this, you feel worse than when the alarm first went off — groggy, disoriented, and vaguely guilty. The fragmented dozing provided no real rest, only 'sleep inertia' that clings to you for hours.",
+          "explanation": "Snoozing is one of the most counterproductive sleep behaviours. Each 9-minute snooze initiates a new sleep cycle that is immediately interrupted, creating repeated sleep inertia — the grogginess that follows awakening from light sleep. Research shows that people who snooze report feeling more tired than those who set a single later alarm, even with the same total time in bed.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Get up immediately when the alarm sounds",
+          "effects": { "energy": 5, "willpower": 10, "sleepDebt": -0.5, "companions": { "focus": 2, "mood": 1 } },
+          "outcome": "The alarm sounds and your feet hit the floor. It's not pleasant — the first five minutes are genuinely uncomfortable. But you step outside, let the morning light hit your eyes (even through clouds, it's 10x brighter than indoor light), and within 20 minutes you feel properly awake. By afternoon, you feel a quiet pride in holding the line.",
+          "explanation": "Immediate wake-up preserves circadian timing and builds the self-efficacy that is central to long-term behaviour change. Huberman emphasises that morning light exposure — even on overcast days — provides sufficient lux to trigger the cortisol pulse that anchors your wake cycle. The discomfort is real but brief; the circadian benefit lasts all day.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Allow yourself a 30-minute lie-in, but no more",
+          "effects": { "energy": 2, "willpower": 2, "sleepDebt": 0, "companions": { "focus": 0, "mood": 1 } },
+          "outcome": "You reset the alarm for 8am and doze lightly. When it sounds again, you get up. It's not the iron discipline of an immediate rise, but the 30-minute variance is within the acceptable range. Your circadian rhythm barely notices, and the small indulgence feels earned.",
+          "explanation": "Sleep researchers generally agree that a variance of 30 minutes or less from your usual wake time has minimal circadian impact. This is a pragmatic compromise — it acknowledges that perfect consistency is unrealistic while keeping the deviation within a physiologically insignificant range. The key is that 30 minutes doesn't become 90.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Turn off the alarm completely and sleep until you wake naturally",
+          "effects": { "energy": -8, "willpower": -8, "sleepDebt": 1.5, "companions": { "focus": -2, "mood": -1 } },
+          "outcome": "Bliss. You sleep till 10am — a full 2.5 hours past your usual time. The morning feels luxurious. But that night, you lie awake until well past midnight, unable to sleep. Monday morning is a disaster, and it takes three days for your schedule to recover. One Sunday lie-in has cost you half the week.",
+          "explanation": "A 2.5-hour deviation from your wake time creates significant social jet lag. Your suprachiasmatic nucleus receives delayed light exposure, shifting your entire circadian rhythm later. Walker's research demonstrates that weekend lie-ins of 2+ hours are associated with increased BMI, depressed mood on Monday, and reduced cognitive performance lasting into midweek.",
+          "quality": "poor"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "id": "w3c1",
+    "title": "The Immovable Alarm",
+    "description": "Set the same wake time every single day this week — including Saturday and Sunday. Choose a time that works for your weekday schedule and hold it on weekends with no more than 30 minutes of variation. This is the hardest challenge on the trail, but it is also the most transformative. If your weekday alarm is 7am, your weekend alarm should be no later than 7:30am. Expect the first weekend to be uncomfortable. By the second, your body will begin to adjust.",
+    "commitEffects": { "willpower": 5, "knowledge": 3 },
+    "deferEffects": { "willpower": -5 }
+  }
+}

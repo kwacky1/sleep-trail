@@ -1,0 +1,141 @@
+{
+  "week": 6,
+  "name": "Trading Post",
+  "theme": "Nutrition, Exercise & Substances",
+  "trailNarrative": "After the mountain pass, the trail opens into a wide valley where a bustling trading post sits at the crossroads. Merchants hawk coffee, spirits, tonics, and all manner of provisions. What you choose to put in your wagon — and your body — will determine whether the next leg of the journey strengthens or weakens your party.",
+  "educationalBrief": "What you consume and when you consume it has a profound impact on sleep quality. Caffeine, the world's most widely used psychoactive substance, works by blocking adenosine receptors — the very chemical that builds sleep pressure throughout the day. With a half-life of 5–7 hours, a 2pm coffee means roughly 50% of that caffeine is still circulating at 8pm, and 25% at midnight. That's enough to measurably reduce deep sleep even if you fall asleep on time.\n\nAlcohol is perhaps the most misunderstood sleep disruptor. While it acts as a sedative and can help you fall unconscious faster, it is not true sleep. Alcohol fragments sleep architecture, suppresses REM sleep (critical for emotional processing and memory), and causes more awakenings in the second half of the night as your liver metabolises it. Walker calls alcohol one of the most potent REM sleep suppressors known to science.\n\nExercise is sleep's best friend — but timing matters. Regular physical activity, particularly aerobic exercise, increases the amount of deep slow-wave sleep you get. However, vigorous exercise within 2–3 hours of bedtime raises core body temperature and stimulates the sympathetic nervous system, both of which delay sleep onset. Morning or early afternoon exercise aligns perfectly with your circadian rhythm and consistently improves sleep quality in clinical studies.",
+  "questions": [
+    {
+      "id": "w6q1",
+      "text": "Caffeine has a half-life of 5–7 hours. If you drink coffee at 2pm, approximately what percentage is still in your system at midnight?",
+      "choices": [
+        { "label": "A", "text": "Less than 5% — it's basically gone by evening", "correct": false },
+        { "label": "B", "text": "About 10% — a negligible amount", "correct": false },
+        { "label": "C", "text": "About 25% — still enough to measurably disrupt sleep", "correct": true },
+        { "label": "D", "text": "About 75% — caffeine barely decreases over 10 hours", "correct": false }
+      ],
+      "explanation": "With a half-life of approximately 6 hours, a 2pm coffee loses half its caffeine by ~8pm (50% remaining) and another partial half-life by midnight leaves roughly 25% still active in your system. Walker (2017) emphasises that even this reduced amount — equivalent to a quarter-cup of coffee — is sufficient to reduce deep sleep by 15–20%. Most people vastly underestimate how long caffeine persists.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w6q2",
+      "text": "What does alcohol actually do to your sleep?",
+      "choices": [
+        { "label": "A", "text": "It helps you sleep more deeply throughout the entire night", "correct": false },
+        { "label": "B", "text": "It acts as a sedative that induces unconsciousness but fragments sleep, suppresses REM, and causes more awakenings in the second half of the night", "correct": true },
+        { "label": "C", "text": "It has no significant effect on sleep quality if consumed in moderation", "correct": false },
+        { "label": "D", "text": "It primarily affects sleep onset but has no impact on sleep stages", "correct": false }
+      ],
+      "explanation": "Alcohol is a sedative, and sedation is not sleep. While alcohol can help you lose consciousness faster, the resulting sleep is fragmented and of poor quality. Alcohol suppresses REM sleep — the stage critical for emotional regulation and memory consolidation — particularly in the first half of the night. As your liver metabolises the alcohol in the second half, you experience more awakenings and lighter sleep. Walker describes it as one of the most misunderstood sleep disruptors in modern society.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w6q3",
+      "text": "When is the best time to exercise for optimal sleep quality?",
+      "choices": [
+        { "label": "A", "text": "Right before bed — it tires you out so you fall asleep faster", "correct": false },
+        { "label": "B", "text": "It doesn't matter when you exercise — the effects on sleep are the same regardless of timing", "correct": false },
+        { "label": "C", "text": "Morning or early afternoon — exercise improves deep sleep, but vigorous exercise within 2–3 hours of bedtime can delay sleep onset", "correct": true },
+        { "label": "D", "text": "Late evening is best because your body cools down quickly after exercise", "correct": false }
+      ],
+      "explanation": "Exercise is one of the most powerful natural sleep enhancers, increasing the amount of deep slow-wave sleep you achieve. However, vigorous exercise within 2–3 hours of bedtime raises core body temperature by 1–2°C and activates the sympathetic nervous system — both of which oppose the body's natural pre-sleep cooling process. Huberman recommends morning exercise to align with cortisol's natural peak, and meta-analyses consistently show morning or early afternoon exercise yields the greatest sleep benefits.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w6s1",
+      "title": "Friday Drinks",
+      "narrative": "It's been a long week on the trail, and your fellow travellers have found a tavern at the trading post. Fiddle music spills into the evening air, lanterns glow warm, and someone's already ordered a round. 'Come on,' they call, 'you've earned this!' The ale is flowing and the company is good — but you know the trail resumes at dawn.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Skip the tavern entirely and head straight to bed",
+          "effects": { "energy": 5, "willpower": 3, "sleepDebt": -1, "companions": { "energy": 1, "mood": -1, "immunity": 1 } },
+          "outcome": "You wave goodnight and retire to your tent. The sleep is excellent — deep, uninterrupted, restorative. But lying in the dark, you can hear the laughter and music. There's a pang of loneliness. Your companions note you seem distant in the morning.",
+          "explanation": "Complete abstinence maximises sleep quality but can come at a social cost. Social connection is itself important for mental health and, indirectly, sleep quality. Research shows that loneliness and social isolation increase cortisol levels and worsen sleep over time. The optimal strategy balances both social wellbeing and sleep hygiene.",
+          "quality": "good"
+        },
+        {
+          "label": "B",
+          "text": "Join for 1–2 drinks, stop by 7pm, and enjoy the company",
+          "effects": { "energy": 5, "willpower": 5, "sleepDebt": -0.5, "companions": { "energy": 1, "mood": 2, "focus": 1 } },
+          "outcome": "You join the table, share stories, and nurse two ales over a couple of hours. By 7pm you switch to water, and by 9pm you're back at camp with a warm glow and a clear head. Your sleep is good — the moderate, early consumption gives your body time to metabolise the alcohol before deep sleep begins. Best of both worlds.",
+          "explanation": "Moderate alcohol consumed at least 3–4 hours before bed has significantly less impact on sleep architecture than drinking close to bedtime. The liver metabolises roughly one standard drink per hour, so two drinks finishing at 7pm means most alcohol is cleared by 9–10pm. This preserves the crucial REM-heavy sleep cycles in the second half of the night while maintaining the social benefits that support long-term mental health.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Match everyone round for round — it's Friday, you deserve it",
+          "effects": { "energy": -10, "willpower": -5, "sleepDebt": 2.5, "companions": { "energy": -2, "focus": -2, "mood": -1, "immunity": -1, "memory": -2 } },
+          "outcome": "The night is a blur of songs, toasts, and stumbling back to camp well past midnight. You collapse into your bedroll and pass out almost immediately. But it's not sleep — it's sedation. You wake at 3am, heart racing, mouth dry, mind buzzing. The rest of the night is fitful. Dawn arrives like a hammer.",
+          "explanation": "Heavy alcohol consumption devastates sleep. While you may lose consciousness quickly, Walker's research shows that alcohol fragments sleep into shallow non-REM stages, almost completely suppresses REM sleep, triggers sympathetic nervous system activation as blood alcohol falls (causing the classic 3am waking), and acts as a diuretic causing further awakenings. The next day's cognitive impairment compounds the hangover — a double penalty.",
+          "quality": "poor"
+        },
+        {
+          "label": "D",
+          "text": "Join the group but drink non-alcoholic beverages all evening",
+          "effects": { "energy": 5, "willpower": 5, "sleepDebt": -1, "companions": { "mood": 1, "energy": 1, "focus": 1 } },
+          "outcome": "You take a seat, order a ginger beer, and settle into the conversation. Nobody minds — or even notices — what's in your glass. The stories are just as funny, the music just as lively. You head back to camp at a reasonable hour, socially fulfilled and biologically uncompromised. Sleep comes easy and deep.",
+          "explanation": "Non-alcoholic socialising provides all the mental health benefits of connection with zero sleep disruption. Research increasingly shows that the social bonding attributed to alcohol is actually driven by the social context, not the substance itself. This approach requires some social confidence but preserves both sleep quality and social wellbeing perfectly.",
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "id": "w6s2",
+      "title": "The 4pm Coffee",
+      "narrative": "The afternoon sun beats down on the trading post and your eyelids grow heavy. The merchant has brewed a fresh pot of the finest coffee — rich, aromatic, and free for the taking. The dark liquid steams invitingly. Your body screams for energy, but the wise part of your brain whispers a warning about the hours ahead.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Grab a large coffee — you need the energy now",
+          "effects": { "energy": -3, "willpower": -3, "sleepDebt": 1.5, "companions": { "energy": -1, "focus": -1, "mood": -1 } },
+          "outcome": "The coffee is magnificent — you feel alive, sharp, unstoppable. For about three hours. Then the jitters set in, followed by a crash. At bedtime, you're simultaneously exhausted and wired. Sleep doesn't arrive until well past midnight. The caffeine is still whispering in your neurons, stealing your deep sleep even after you drift off.",
+          "explanation": "A large coffee at 4pm delivers roughly 200mg of caffeine. With a half-life of 5–7 hours, approximately 100mg remains at 10pm and 50mg at 2am. Walker's research demonstrates that even modest caffeine levels reduce deep sleep by 15–20%, and a study in the Journal of Clinical Sleep Medicine found that caffeine consumed 6 hours before bed still significantly reduced sleep quality. The temporary alertness is borrowed from tonight's sleep.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Have a small cup and accept some minor sleep impact",
+          "effects": { "energy": 0, "willpower": 0, "sleepDebt": 0.5, "companions": { "focus": 0, "mood": 0 } },
+          "outcome": "You pour a small cup — just enough to take the edge off the afternoon slump. It helps modestly, and the lower dose means less caffeine lingering at bedtime. Sleep is slightly delayed but not dramatically disrupted. A compromise, neither great nor terrible.",
+          "explanation": "A small coffee (~80mg caffeine) at 4pm will leave roughly 40mg in your system at 10pm — less disruptive than a large dose, but still measurable. This is a pragmatic middle ground. If this becomes a daily habit, however, the cumulative effect on deep sleep can be significant over weeks. Huberman suggests that if you must have afternoon caffeine, keeping the dose low and the timing as early as possible minimises the damage.",
+          "quality": "okay"
+        },
+        {
+          "label": "C",
+          "text": "Decline and go for a brisk 10-minute walk instead",
+          "effects": { "energy": 8, "willpower": 5, "sleepDebt": -0.5, "companions": { "energy": 2, "focus": 1, "mood": 1 } },
+          "outcome": "You step away from the coffee pot and walk briskly around the trading post perimeter. The fresh air fills your lungs, your heart rate rises gently, and within minutes the fog lifts. The energy boost is real, natural, and — critically — comes without the midnight price tag. Your companions seem energised by the movement too.",
+          "explanation": "A 10-minute walk is one of the most effective natural energy boosters available. Research published in the journal Physiology & Behaviour found that a brief walk increased subjective energy levels more than a small dose of caffeine, with the added benefit of zero sleep disruption. The mechanism involves increased blood flow to the brain, mild sympathetic activation, and exposure to natural light — all of which combat afternoon drowsiness without borrowing from tonight's sleep.",
+          "quality": "optimal"
+        },
+        {
+          "label": "D",
+          "text": "Switch to decaf — enjoy the ritual without the caffeine",
+          "effects": { "energy": 3, "willpower": 3, "sleepDebt": 0, "companions": { "mood": 1 } },
+          "outcome": "You pour a decaf and savour the warmth, the aroma, the ritual. It's surprisingly satisfying. The placebo effect of holding a warm cup and going through familiar motions provides a gentle lift. Your sleep tonight will be unaffected.",
+          "explanation": "Decaffeinated coffee contains only 2–15mg of caffeine per cup compared to 80–200mg in regular coffee — a negligible amount for sleep disruption. Research shows that much of coffee's perceived energy boost comes from conditioned association (the ritual, the taste, the warmth) rather than pharmacology alone. Switching to decaf after your cutoff time preserves the behavioural comfort while protecting sleep architecture.",
+          "quality": "good"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "id": "w6c1",
+    "title": "The Caffeine Cutoff",
+    "description": "No caffeine after 2pm for the entire week. This includes coffee, tea, energy drinks, and cola. Track how your sleep onset time changes — many people notice they fall asleep 10–20 minutes faster by day three. If you currently drink caffeine later than 2pm, this challenge may also reveal how much of your 'normal' sleep difficulty was actually caffeine-related.",
+    "commitEffects": { "willpower": 5, "knowledge": 3 },
+    "deferEffects": { "willpower": -5 }
+  }
+}

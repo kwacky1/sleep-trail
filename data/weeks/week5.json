@@ -1,0 +1,141 @@
+{
+  "week": 5,
+  "name": "Mountain Pass",
+  "theme": "Stress, Relaxation & Wind-Down",
+  "trailNarrative": "The trail rises steeply now, winding through jagged mountain passes where the air grows thin and the wind howls through the rocks. Your party is weary — not from the walking, but from the weight on their minds. Up here, there's nowhere to hide from the thoughts that chase you. If you can learn to quiet the storm inside, the descent on the other side will be gentle.",
+  "educationalBrief": "Stress is the single most common cause of acute insomnia. When your mind is racing at bedtime, your body is flooded with cortisol and adrenaline — hormones designed to keep you alert and ready for danger. This sympathetic nervous system activation directly suppresses melatonin production, making it physiologically difficult to fall asleep regardless of how tired you feel.\n\nThe antidote is deliberate activation of the parasympathetic nervous system — your body's 'rest and digest' mode. Techniques like progressive muscle relaxation, controlled breathing exercises, and structured wind-down routines send powerful signals to your brain that it's safe to sleep. Research from Harvard Medical School and CBT-I protocols consistently show these techniques reduce sleep onset latency by 15–20 minutes on average.\n\nThe concept of a 'sleep runway' is crucial: just as a plane can't stop instantly, your brain can't switch from full alertness to sleep. A 30–60 minute buffer of dim lights, calm activities, and screen-free time gives your neurochemistry time to transition. This isn't luxury — it's biological necessity.",
+  "questions": [
+    {
+      "id": "w5q1",
+      "text": "What is the 'sleep runway' concept that sleep researchers recommend?",
+      "choices": [
+        { "label": "A", "text": "A special mattress designed to simulate the feeling of floating", "correct": false },
+        { "label": "B", "text": "A 30–60 minute wind-down period before bed with dim lights and calm activities — your brain needs a transition period to land into sleep", "correct": true },
+        { "label": "C", "text": "Running on a treadmill for 30 minutes before bed to tire yourself out", "correct": false },
+        { "label": "D", "text": "Setting multiple alarms in sequence to wake up gradually", "correct": false }
+      ],
+      "explanation": "Just as a plane needs a runway to land safely, your brain needs 30–60 minutes of low-stimulation activity to transition from wakefulness to sleep. During this period, dim lights signal your suprachiasmatic nucleus to ramp up melatonin production, and calm activities allow cortisol levels to drop. Walker (2017) and CBT-I protocols both emphasise this transition period as fundamental to healthy sleep onset.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w5q2",
+      "text": "The 4-7-8 breathing technique involves what pattern?",
+      "choices": [
+        { "label": "A", "text": "Inhale for 4 seconds, hold for 7 seconds, exhale for 8 seconds — activating the parasympathetic nervous system", "correct": true },
+        { "label": "B", "text": "Take 4 breaths, hold the 7th breath, then exhale 8 times rapidly", "correct": false },
+        { "label": "C", "text": "Breathe normally for 4 minutes, hold your breath for 7 seconds, then sleep within 8 minutes", "correct": false },
+        { "label": "D", "text": "Inhale for 4 seconds, exhale for 7 seconds, rest for 8 seconds", "correct": false }
+      ],
+      "explanation": "The 4-7-8 technique (popularised by Dr Andrew Weil, based on pranayama yoga breathing) works because the extended exhale activates the vagus nerve, which triggers the parasympathetic nervous system. The prolonged hold increases CO₂ in the blood, which has a natural calming effect. Research published in Frontiers in Psychiatry (2018) confirms that controlled breathing exercises significantly reduce physiological arousal and improve sleep onset.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w5q3",
+      "text": "What happens physiologically when you're stressed at bedtime?",
+      "choices": [
+        { "label": "A", "text": "Your body temperature drops too quickly, making you uncomfortable", "correct": false },
+        { "label": "B", "text": "Your melatonin production doubles as a stress response", "correct": false },
+        { "label": "C", "text": "Cortisol and adrenaline remain elevated, suppressing melatonin and keeping your sympathetic nervous system in fight-or-flight mode", "correct": true },
+        { "label": "D", "text": "Your brain produces too much serotonin, which paradoxically keeps you awake", "correct": false }
+      ],
+      "explanation": "Stress activates the hypothalamic-pituitary-adrenal (HPA) axis, flooding your system with cortisol and adrenaline. These hormones directly suppress melatonin production and keep your sympathetic nervous system — the fight-or-flight system — fully engaged. As Walker explains in 'Why We Sleep,' this is an evolutionary feature: your brain treats stress as a potential threat, and sleeping during a threat would be dangerous. The problem is that modern stressors (work emails, financial worries) trigger the same ancient response as a predator outside the cave.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w5s1",
+      "title": "The Deadline Crunch",
+      "narrative": "A rider arrives at camp with urgent news — the supply report is due at the next fort by dawn. Your lantern burns low and there's still two hours of ledger work remaining. The clock reads 10pm. The trail waits for no one, but neither does your body.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Pull an all-nighter to finish everything perfectly",
+          "effects": { "energy": -15, "willpower": -10, "sleepDebt": 3, "companions": { "energy": -2, "focus": -2, "mood": -2, "immunity": -1, "memory": -2 } },
+          "outcome": "You work through the night by candlelight. The report is done, but as dawn breaks you can barely stand. Your hands shake, your thoughts are scattered, and the trail ahead looks impossibly long. Your companions eye you with deep concern.",
+          "explanation": "A single all-nighter reduces cognitive performance by up to 40% (Williamson & Feyer, 2000) and creates a sleep debt that takes multiple nights to recover from. It impairs memory consolidation, emotional regulation, and immune function. The completed work is also likely to be lower quality than you think — studies show sleep-deprived individuals overestimate their own performance.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Work one more focused hour, then sleep and set an early alarm to finish",
+          "effects": { "energy": 5, "willpower": 5, "sleepDebt": -0.5, "companions": { "focus": 1, "mood": 1, "memory": 1 } },
+          "outcome": "You work with intense focus for one hour, making excellent progress. At 11pm, you extinguish the lantern and sleep. The 5am alarm feels early, but you rise with a clear mind and finish the report efficiently. Your companions nod approvingly — a wise trail leader knows when to rest.",
+          "explanation": "Splitting work across a sleep period is more effective than continuous work. Sleep consolidates what you've learned and worked on (Walker, 2017), meaning the morning session benefits from overnight memory processing. Research shows that well-rested work in the morning is significantly more efficient and accurate than fatigued late-night work.",
+          "quality": "good"
+        },
+        {
+          "label": "C",
+          "text": "Stop now and wake at 5am to do all remaining work",
+          "effects": { "energy": 3, "willpower": 0, "sleepDebt": -1, "companions": { "energy": 1, "focus": 1, "mood": 0 } },
+          "outcome": "You bank on a full night's sleep restoring your faculties. You sleep well, but the 5am start is tight. The pressure is real, but your rested mind works quickly. It's a gamble — you finish just in time, heart pounding. The trail rewards the bold, but only when they've slept.",
+          "explanation": "This approach maximises sleep, which is optimal for cognitive function. However, it concentrates all pressure into the morning, which can trigger a cortisol spike. If you can actually fall asleep without anxiety about the unfinished work, this is an excellent strategy. CBT-I research suggests that if racing thoughts keep you awake, it may be better to do some work first to ease the mental load.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Take stimulants and power through the night",
+          "effects": { "energy": -10, "willpower": -5, "sleepDebt": 3, "companions": { "energy": -2, "focus": -1, "mood": -2, "immunity": -2, "memory": -1 } },
+          "outcome": "You brew a strong pot and add something extra from the medicine wagon. Your heart races as you scrawl through the night. The report is finished, but you feel dreadful — jittery, nauseous, and hollow. The stimulants have merely borrowed energy from tomorrow, with interest.",
+          "explanation": "Stimulants like caffeine and stronger substances don't replace sleep — they mask the feeling of sleepiness while the cognitive impairment continues. Caffeine blocks adenosine receptors but doesn't clear the adenosine itself, creating a 'caffeine crash' when it wears off. Combined with total sleep deprivation, this approach devastates next-day performance, immune function, and emotional stability.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "w5s2",
+      "title": "Racing Mind",
+      "narrative": "The day on the trail was brutal — a broken axle, a river crossing gone wrong, and harsh words exchanged with a fellow traveller. Now you lie in your bedroll under the stars, exhausted to the bone, but your mind spins like a wagon wheel. Every worry, every regret, every fear circles endlessly. Sleep feels impossible.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Try progressive muscle relaxation, tensing and releasing from toes to head",
+          "effects": { "energy": 8, "willpower": 5, "sleepDebt": -1, "companions": { "energy": 1, "focus": 1, "mood": 2, "immunity": 1 } },
+          "outcome": "You close your eyes and begin. Tense the toes for five seconds... release. Tense the calves... release. Slowly, muscle by muscle, the tension drains from your body like water into the earth. By the time you reach your shoulders, the racing thoughts have quieted to a whisper. Sleep takes you gently, like a river carrying a leaf downstream.",
+          "explanation": "Progressive muscle relaxation (PMR) is one of the most evidence-based relaxation techniques in CBT-I. By systematically tensing and releasing muscle groups, you activate the parasympathetic nervous system and redirect attention from anxious thoughts to physical sensations. A meta-analysis in BMC Psychiatry (2020) found PMR significantly improved sleep quality across multiple studies. It works because you cannot be physically relaxed and mentally anxious simultaneously.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "Grab your phone to distract yourself with something entertaining",
+          "effects": { "energy": -5, "willpower": -5, "sleepDebt": 1, "companions": { "focus": -1, "mood": -1 } },
+          "outcome": "The bright screen is a jolt to your senses. You scroll through news, messages, idle curiosity. An hour vanishes. When you finally put the phone down, your mind is more wired than before, buzzing with new information. The darkness feels heavier now. Sleep retreats further into the distance.",
+          "explanation": "Screen use in bed is a triple threat: blue light suppresses melatonin by up to 50% (Harvard Health), the stimulating content activates your cortex, and the behaviour trains your brain to associate bed with wakefulness rather than sleep. This is one of the core principles of stimulus control therapy in CBT-I — the bed must be reserved for sleep.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Get up, light a candle, and write your worries in a journal before returning to bed",
+          "effects": { "energy": 5, "willpower": 3, "sleepDebt": -0.5, "companions": { "mood": 1, "focus": 1 } },
+          "outcome": "You rise quietly, light a low candle, and put pen to paper. Every worry, every task, every nagging thought — you dump them all onto the page. It takes fifteen minutes. When you return to your bedroll, your mind feels lighter, as though you've set down a heavy pack. Sleep comes within minutes.",
+          "explanation": "The 'worry dump' or 'constructive worry' technique is a well-established CBT-I strategy. Research by Scullin et al. (2018) in the Journal of Experimental Psychology found that writing a specific to-do list before bed helped people fall asleep significantly faster than journaling about completed activities. Externalising worries onto paper literally removes them from your working memory, freeing the cognitive resources needed for sleep onset.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Just lie there and wait for sleep to come eventually",
+          "effects": { "energy": -3, "willpower": -5, "sleepDebt": 1.5, "companions": { "mood": -2, "focus": -1 } },
+          "outcome": "Minutes stretch into hours. The more you try to sleep, the more awake you feel. Frustration builds — you're failing at the most basic human function. By the time exhaustion finally claims you, the sky is already lightening. You've spent hours training your brain that bed is a place of struggle.",
+          "explanation": "Lying awake in bed for extended periods is one of the worst things you can do for long-term sleep health. CBT-I's stimulus control principle states that if you're not asleep within 15–20 minutes, you should get up and do something calming until you feel sleepy again. Staying in bed while awake creates a conditioned association between your bed and wakefulness — a cycle that perpetuates insomnia.",
+          "quality": "poor"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "id": "w5c1",
+    "title": "The Breathing Trail",
+    "description": "Try the 4-7-8 breathing technique in bed every night this week. Inhale for 4 seconds, hold for 7 seconds, exhale for 8 seconds. Complete 4 full cycles each night. Notice how your body feels before and after — many people report feeling noticeably calmer by the third cycle.",
+    "commitEffects": { "willpower": 5, "knowledge": 3 },
+    "deferEffects": { "willpower": -5 }
+  }
+}

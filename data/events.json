@@ -1,0 +1,748 @@
+{
+  "events": [
+    {
+      "id": "evt-cold-flu",
+      "name": "Cold Season",
+      "emoji": "🤒",
+      "narrative": "A nasty cold is sweeping through the office. Half the team is sniffling and the communal kitchen looks like a pharmacy. You can feel that telltale tickle in the back of your throat. The trail ahead demands you be at full strength — how you handle this could make or break your week.",
+      "weekRange": [1, 8],
+      "probability": 0.3,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Prioritise sleep and rest early — head to bed an hour earlier tonight",
+          "effects": {
+            "energy": 5,
+            "willpower": 5,
+            "sleepDebt": -2,
+            "companions": { "immunity": 2, "energy": 1 }
+          },
+          "outcome": "You tuck in early with a warm herbal tea. Your body fights off the cold overnight and you wake up feeling surprisingly human. Your immune system thanks you.",
+          "explanation": "Sleep is your immune system's best friend. During deep sleep, your body produces cytokines — proteins that help fight infection and inflammation. Getting extra sleep when you feel illness coming on can genuinely prevent a full-blown cold.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "Push through and ignore it — you've got things to do",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 3,
+            "companions": { "immunity": -2, "energy": -2 }
+          },
+          "outcome": "You soldier on but the cold hits hard two days later. You're wiped out for the rest of the week, sleeping badly because you can't breathe and dragging yourself through each day.",
+          "explanation": "Ignoring early illness signs and pushing through typically extends recovery time. Sleep deprivation reduces natural killer cell activity by up to 70%, making you far more susceptible to viruses your body could otherwise fight off.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Load up on vitamin C supplements and stay up worrying about getting sick",
+          "effects": {
+            "energy": -5,
+            "willpower": -5,
+            "sleepDebt": 1,
+            "companions": { "immunity": 0, "energy": -1 }
+          },
+          "outcome": "You down a handful of vitamin C tablets and spend the evening anxiously checking your temperature. The worry keeps you up an extra hour past bedtime. You feel a bit rough but survive.",
+          "explanation": "While vitamin C has modest benefits, the anxiety and lost sleep undermine your immune response more than the supplements help. Sleep is a far more powerful immune booster than any supplement — one night of poor sleep can reduce immune cell activity by 70%.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Call in sick but binge Netflix all night — may as well enjoy the day off",
+          "effects": {
+            "energy": -10,
+            "willpower": -5,
+            "sleepDebt": 2,
+            "companions": { "immunity": -1, "energy": -1 }
+          },
+          "outcome": "You call in sick (good instinct) but then stay up until 2am watching an entire series. You've traded work stress for screen-induced sleep disruption. The cold lingers longer than it needed to.",
+          "explanation": "Taking a sick day is smart, but the recovery benefit is wasted if you don't actually rest. Late-night screen exposure suppresses melatonin production by up to 50%, and the blue light tricks your brain into thinking it's daytime — exactly the opposite of what your immune system needs.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-midnight-scroll",
+      "name": "The Midnight Scroll",
+      "emoji": "📱",
+      "narrative": "It's 1:47am. A notification lights up your phone on the bedside table. The pale blue glow cuts through the darkness like a lighthouse beam. Your half-asleep brain registers movement, colour, possibility. Your hand is already reaching for it before you're fully conscious. This is the moment that separates the sleep-wise from the sleep-deprived.",
+      "weekRange": [1, 8],
+      "probability": 0.5,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Put the phone face-down immediately without looking at it",
+          "effects": {
+            "energy": 5,
+            "willpower": 10,
+            "sleepDebt": 0,
+            "companions": { "focus": 1, "memory": 1 }
+          },
+          "outcome": "You flip the phone over without even reading the notification. A small victory, but a powerful one. You're back asleep within minutes. Tomorrow-you sends a thank you note.",
+          "explanation": "Not engaging with the phone preserves your sleepy state. Even briefly reading a notification activates your prefrontal cortex and suppresses melatonin. The ability to resist this urge is a genuine sleep skill — and it gets easier with practice.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "\"Just check one thing\" — you'll put it right back",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 3,
+            "companions": { "focus": -2, "memory": -2 }
+          },
+          "outcome": "One notification becomes a message reply, becomes a quick scroll, becomes 45 minutes of wide-awake doom-scrolling. By the time you put the phone down, your brain is buzzing and sleep feels impossible.",
+          "explanation": "The 'just one thing' trap is one of the most common sleep disruptors. Each interaction triggers dopamine release, which actively opposes the adenosine (sleep pressure) your brain has been building. Blue light exposure at this hour can delay your circadian clock by up to 90 minutes.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Read a few messages briefly, then do a breathing exercise to resettle",
+          "effects": {
+            "energy": -3,
+            "willpower": 0,
+            "sleepDebt": 1,
+            "companions": { "focus": 0, "memory": 0 }
+          },
+          "outcome": "You check the messages — nothing urgent, of course. The breathing exercise helps counteract the alerting effect, and you manage to fall back asleep within 20 minutes. Not perfect, but decent damage control.",
+          "explanation": "While checking the phone wasn't ideal, the breathing exercise activates your parasympathetic nervous system (rest-and-digest mode), helping to counteract the cortisol and dopamine spike from screen engagement. A good recovery strategy when willpower fails.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Open social media and scroll until you feel tired again",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 4,
+            "companions": { "focus": -2, "memory": -1 }
+          },
+          "outcome": "An hour later, you're watching videos of strangers cooking elaborate meals at 3am. You don't feel tired — you feel wired. The algorithm has won. Sleep has lost.",
+          "explanation": "Social media apps are specifically engineered to keep you engaged through variable reward schedules — the same mechanism that makes poker machines addictive. Combined with blue light exposure, you're actively fighting every sleep mechanism your brain has. 'Scrolling until tired' almost never works.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-surprise-drinks",
+      "name": "Surprise Drinks",
+      "emoji": "🍻",
+      "narrative": "Your phone buzzes — an old mate you haven't seen in months is in town for one night only! They want to catch up over drinks at a bar downtown. It's already 6pm and your carefully planned wind-down routine is looking nervously at the calendar. The trail demands discipline, but the trail also demands a life worth living.",
+      "weekRange": [3, 8],
+      "probability": 0.35,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Go for one drink, set a hard limit, and leave by 9pm",
+          "effects": {
+            "energy": -3,
+            "willpower": 5,
+            "sleepDebt": 1,
+            "companions": { "mood": 1, "immunity": -1 }
+          },
+          "outcome": "You have a great catch-up over a single beer. You're home by 9:30pm with time for a shortened wind-down. The alcohol has a mild effect on your sleep quality, but the social connection was worth it.",
+          "explanation": "One standard drink metabolises in about 1-2 hours. Having it early in the evening minimises sleep disruption. Social connection is genuinely important for mental health and sleep — loneliness and isolation are themselves risk factors for insomnia.",
+          "quality": "good"
+        },
+        {
+          "label": "B",
+          "text": "Go and match them drink for drink all night",
+          "effects": {
+            "energy": -20,
+            "willpower": -10,
+            "sleepDebt": 5,
+            "companions": { "mood": 1, "immunity": -2 }
+          },
+          "outcome": "What a night! You stumble home at midnight, pass out quickly but wake at 3am with a racing heart. The rest of the night is fragmented, sweaty, and miserable. Tomorrow is a write-off.",
+          "explanation": "Alcohol is the most misunderstood sleep substance. While it helps you fall asleep faster (sedation, not natural sleep), it massively disrupts REM sleep in the second half of the night. It also causes dehydration, blood sugar drops, and rebound wakefulness — often at 3-4am when the alcohol wears off.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Suggest meeting for a coffee or evening walk instead",
+          "effects": {
+            "energy": 3,
+            "willpower": 5,
+            "sleepDebt": 0,
+            "companions": { "mood": 2, "energy": 1 }
+          },
+          "outcome": "Your mate is surprised but game. You grab a decaf and go for a walk along the river. The conversation is actually better without the noisy bar. You're home in time for your full wind-down routine, buzzing from good company — not alcohol.",
+          "explanation": "Reframing social events away from alcohol is one of the most powerful sleep-protective strategies. Evening walks combine gentle exercise, social connection, and reduced light exposure — a trifecta for good sleep. Most friends won't mind the alternative once you suggest it.",
+          "quality": "optimal"
+        },
+        {
+          "label": "D",
+          "text": "Decline entirely — sleep comes first",
+          "effects": {
+            "energy": 0,
+            "willpower": -3,
+            "sleepDebt": 0,
+            "companions": { "mood": -2, "energy": 0 }
+          },
+          "outcome": "You protect your sleep schedule perfectly, but you lie in bed thinking about the fun you're missing. A tinge of regret and FOMO creeps in. Your sleep is technically fine, but your mood takes a hit.",
+          "explanation": "While protecting sleep is important, complete social isolation in the name of sleep hygiene can backfire. Loneliness, regret, and FOMO can themselves cause rumination at bedtime. Good sleep health is about sustainable balance, not rigid rules that make you miserable.",
+          "quality": "okay"
+        }
+      ]
+    },
+    {
+      "id": "evt-redeye-flight",
+      "name": "Red-Eye Flight",
+      "emoji": "✈️",
+      "narrative": "Work has dropped a bombshell — you need to be interstate for a 9am meeting tomorrow. The only options are a red-eye flight tonight or an early morning departure. Your sleep schedule shudders at the thought. The trail has thrown you a curveball that even the most seasoned travellers dread.",
+      "weekRange": [4, 8],
+      "probability": 0.2,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Take the red-eye and caffeinate heavily tomorrow to compensate",
+          "effects": {
+            "energy": -20,
+            "willpower": -10,
+            "sleepDebt": 5,
+            "companions": { "focus": -2, "energy": -2 }
+          },
+          "outcome": "You barely sleep on the plane. Triple espressos get you through the meeting, but you're jittery and unfocused. The caffeine keeps you wired well into the next night, creating a two-day sleep disruption cascade.",
+          "explanation": "Caffeine blocks adenosine receptors — it doesn't remove the sleep debt, just masks it. Heavy caffeine use after sleep deprivation creates a vicious cycle: you can't sleep the next night because of caffeine, then need more caffeine the following day. One night of lost sleep can impair cognitive function equivalent to a blood alcohol level of 0.1%.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Book the morning flight and protect tonight's sleep",
+          "effects": {
+            "energy": 0,
+            "willpower": 5,
+            "sleepDebt": 0,
+            "companions": { "focus": 1, "energy": 1 }
+          },
+          "outcome": "You set an early alarm and get a solid 6 hours of sleep. The early start isn't ideal, but you arrive at the meeting sharp, focused, and coherent. Your boss is impressed. Your sleep schedule survives intact.",
+          "explanation": "Protecting a full night's sleep — even a slightly shorter one — is almost always better than an all-nighter. Sleep consolidation (uninterrupted blocks) matters enormously for memory, focus, and emotional regulation. You'll perform significantly better on 6 solid hours than 2 fragmented ones.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Take the red-eye but bring an eye mask and earplugs, skip caffeine next day",
+          "effects": {
+            "energy": -10,
+            "willpower": 0,
+            "sleepDebt": 3,
+            "companions": { "focus": -1, "energy": -1 }
+          },
+          "outcome": "The eye mask and earplugs help you grab about 3 hours of broken sleep on the plane. Without caffeine, the next day is tough but honest — and you sleep brilliantly the following night, recovering quickly.",
+          "explanation": "If you must take a red-eye, minimising light exposure with an eye mask helps preserve melatonin production. Skipping caffeine the next day allows your natural sleep pressure (adenosine) to build properly, leading to excellent recovery sleep that night. It's a short-term sacrifice for faster recovery.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Take the red-eye and sleep all of the next day to catch up",
+          "effects": {
+            "energy": -10,
+            "willpower": -5,
+            "sleepDebt": 2,
+            "companions": { "focus": -1, "energy": -1 }
+          },
+          "outcome": "You crash after the meeting and sleep until 5pm. You feel groggy and disoriented. When bedtime comes, you're wide awake. Your circadian rhythm is now thoroughly confused and takes three days to recover.",
+          "explanation": "Sleeping all day after a bad night is one of the most counterintuitive sleep traps. Extended daytime sleep shifts your circadian rhythm and depletes your sleep drive (adenosine), making it very hard to sleep at your normal time. It's better to push through with mild fatigue and go to bed at your normal time.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-anxiety-ambush",
+      "name": "Anxiety Ambush",
+      "emoji": "😰",
+      "narrative": "You've done everything right today. Wind-down routine: check. Phone away: check. Cool, dark room: check. Then you lie down and WHAM — your brain decides now is the perfect time to replay every awkward thing you've ever said and catastrophise about tomorrow. Your heart races. Your thoughts spiral. The trail just got a lot harder.",
+      "weekRange": [2, 8],
+      "probability": 0.4,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Progressive muscle relaxation — systematically tense and release each muscle group",
+          "effects": {
+            "energy": 5,
+            "willpower": 5,
+            "sleepDebt": 0,
+            "companions": { "mood": 2, "focus": 1 }
+          },
+          "outcome": "Starting from your toes, you tense each muscle group for 5 seconds then release. By the time you reach your shoulders, the physical relaxation has dragged your anxious mind along with it. You drift off without realising it.",
+          "explanation": "Progressive muscle relaxation (PMR) works because anxiety is both mental and physical — your body holds tension that feeds the anxiety loop. By deliberately tensing and releasing muscles, you activate the parasympathetic nervous system and give your mind something structured to focus on instead of worries.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "Lie awake and try to think your way through the anxiety",
+          "effects": {
+            "energy": -15,
+            "willpower": -15,
+            "sleepDebt": 4,
+            "companions": { "mood": -2, "focus": -2 }
+          },
+          "outcome": "Each thought spawns three more. You've now catastrophised about things that haven't happened and may never happen. It's 3am and you're exhausted but wired. The bed has become a battleground.",
+          "explanation": "Trying to 'think through' anxiety in bed almost always makes it worse. This is called cognitive hyperarousal — the more you engage with anxious thoughts, the more alert your brain becomes. The bed should be associated with sleep, not problem-solving. CBT-I (Cognitive Behavioural Therapy for Insomnia) specifically trains people to break this pattern.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Get up for 15 minutes — sit in dim light and write worries in a journal",
+          "effects": {
+            "energy": 0,
+            "willpower": 5,
+            "sleepDebt": 1,
+            "companions": { "mood": 1, "focus": 1 }
+          },
+          "outcome": "You get up, keep the lights low, and write down everything that's bothering you. Somehow, seeing the worries on paper makes them smaller. After 15 minutes, you return to bed and fall asleep within 10 minutes.",
+          "explanation": "This is a core CBT-I technique called stimulus control. If you can't sleep after ~20 minutes, getting up breaks the association between bed and wakefulness. Writing worries down externalises them — research shows this 'constructive worry' exercise reduces sleep onset time by an average of 9 minutes.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Grab your phone for distraction — anything to stop the thoughts",
+          "effects": {
+            "energy": -10,
+            "willpower": -10,
+            "sleepDebt": 3,
+            "companions": { "focus": -2, "mood": -1 }
+          },
+          "outcome": "The phone provides temporary relief from anxiety, but the blue light and stimulating content ensure you're now both anxious AND alert. You've traded one sleep enemy for two.",
+          "explanation": "Using your phone as an anxiety coping mechanism in bed creates a dangerous habit loop. The temporary dopamine hit from scrolling doesn't resolve the anxiety — it just adds blue light exposure and cognitive stimulation on top. Over time, your brain learns to associate bedtime anxiety with phone use, making both problems worse.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-fancy-coffee",
+      "name": "Free Fancy Coffee",
+      "emoji": "☕",
+      "narrative": "Someone's brought in bags of premium single-origin coffee from their holiday. The breakroom smells incredible. Your colleagues are raving about it. It's 4pm and the aroma is calling your name. The trail provides temptation as well as challenges.",
+      "weekRange": [1, 8],
+      "probability": 0.45,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decline politely — you know your caffeine cutoff time",
+          "effects": {
+            "energy": 0,
+            "willpower": 10,
+            "sleepDebt": 0,
+            "companions": { "focus": 1, "energy": 1 }
+          },
+          "outcome": "You smile, say 'smells amazing but I'm cutting off caffeine for the day,' and grab a herbal tea instead. That night, you fall asleep right on schedule. Willpower: exercised.",
+          "explanation": "Caffeine has a half-life of 5-7 hours, meaning a coffee at 4pm still has half its caffeine active at 9-11pm. Even if you fall asleep, caffeine reduces deep sleep (slow-wave sleep) by up to 20%. Knowing and respecting your personal cutoff time is one of the highest-impact sleep habits you can build.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "Drink a full cup — it's free and fancy, you'd be mad not to",
+          "effects": {
+            "energy": 5,
+            "willpower": -5,
+            "sleepDebt": 3,
+            "companions": { "focus": -1, "energy": -1 }
+          },
+          "outcome": "It IS delicious. You feel great for about 2 hours. Then bedtime arrives and you're staring at the ceiling, mind racing, wondering why you can't sleep. Oh right. The coffee. At midnight, half that caffeine is still in your system.",
+          "explanation": "A standard cup of coffee contains about 95mg of caffeine. At 4pm, you'll still have roughly 47mg active at 9pm and 24mg at 2am. This is enough to significantly delay sleep onset and reduce deep sleep quality. The enjoyment of one cup rarely outweighs 2-3 hours of disrupted sleep.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Ask for just a tiny tasting amount — a few sips to appreciate the flavour",
+          "effects": {
+            "energy": 0,
+            "willpower": 0,
+            "sleepDebt": 1,
+            "companions": { "focus": 0, "energy": 0 }
+          },
+          "outcome": "A few small sips let you enjoy the experience without a full caffeine dose. Maybe 15-20mg total. That night, you notice a very slight delay in falling asleep but nothing dramatic. A reasonable compromise.",
+          "explanation": "A small tasting amount (30-50ml) contains roughly 15-20mg of caffeine — well below the threshold that would significantly impact most people's sleep. This harm-reduction approach lets you participate socially and enjoy the experience while respecting your sleep needs.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Ask if there's a decaf version you could try",
+          "effects": {
+            "energy": 0,
+            "willpower": 5,
+            "sleepDebt": 0,
+            "companions": { "focus": 1, "energy": 0 }
+          },
+          "outcome": "Turns out they brought decaf too! You enjoy a full cup of excellent coffee with only trace caffeine. Social participation: achieved. Sleep schedule: intact. You feel like you've cracked the code.",
+          "explanation": "Decaf coffee still contains 2-15mg of caffeine (vs 95mg in regular), which is unlikely to affect sleep. You still get the ritual, the flavour, and the social connection. Building the habit of choosing decaf after your cutoff time is a sustainable, enjoyable strategy.",
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "id": "evt-heatwave",
+      "name": "Heatwave",
+      "emoji": "🌡️",
+      "narrative": "The temperature outside has been brutal all day, and your bedroom feels like the inside of a slow cooker. The thermometer reads 28°C — nearly 10 degrees above the ideal sleeping temperature. Your pillow is warm on both sides. The trail has entered hostile territory, and your body's core temperature isn't dropping like it needs to for sleep.",
+      "weekRange": [2, 7],
+      "probability": 0.25,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Suffer through it — you'll fall asleep eventually",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 4,
+            "companions": { "energy": -2, "mood": -2 }
+          },
+          "outcome": "You toss and turn for hours, sheets sticking to your skin. When you finally fall asleep from sheer exhaustion, your sleep is shallow and fragmented. You wake up feeling like you barely slept at all.",
+          "explanation": "Your core body temperature needs to drop by about 1°C to initiate sleep. In a 28°C room, your body physically cannot cool down enough for quality sleep. Heat exposure fragments sleep architecture, reducing both deep sleep and REM sleep. It's one of the most impactful environmental factors.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Cold shower before bed, set up the fan, switch to thin sheets",
+          "effects": {
+            "energy": 5,
+            "willpower": 5,
+            "sleepDebt": 0,
+            "companions": { "energy": 1, "mood": 1 }
+          },
+          "outcome": "The cold shower drops your core temperature rapidly. Combined with the fan creating airflow and thin cotton sheets, you've created a micro-climate that's genuinely comfortable. You fall asleep faster than expected.",
+          "explanation": "A cold shower before bed is one of the most effective heat-management strategies. It rapidly lowers your core body temperature, and the subsequent vasodilation (blood vessels widening) helps radiate remaining heat. A fan creates convective cooling, and thin natural-fibre sheets wick moisture. Together, these can compensate for a room that's several degrees too warm.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Move to the couch where the air conditioning is",
+          "effects": {
+            "energy": -5,
+            "willpower": -3,
+            "sleepDebt": 1,
+            "companions": { "energy": 0, "mood": 0 }
+          },
+          "outcome": "The lounge room is cooler, which helps. But the couch isn't as comfortable as your bed, the environment is unfamiliar, and the kitchen light keeps catching your eye. You sleep okay — not great, not terrible.",
+          "explanation": "While temperature trumps most other sleep factors, sleeping in an unfamiliar location (even your own couch) can reduce sleep quality. Your brain stays slightly more alert in new sleep environments — a phenomenon called the 'first night effect.' If possible, it's better to cool your bedroom than to relocate.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Stay up until it cools down later in the night",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 4,
+            "companions": { "energy": -2, "focus": -1 }
+          },
+          "outcome": "You wait... and wait. The temperature barely drops. By the time it's bearable at 1am, you've lost three hours of sleep and disrupted your circadian rhythm. The sleep you eventually get is short and unsatisfying.",
+          "explanation": "Delaying bedtime to wait for cooler temperatures is a trap because it disrupts your circadian rhythm — your body's internal clock. Even if the room eventually cools, your sleep pressure has shifted and your body clock is confused. It's better to use cooling strategies at your normal bedtime than to delay sleep.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-3am-wakeup",
+      "name": "3am Wake-Up Call",
+      "emoji": "👶",
+      "narrative": "Something wakes you at 3am — a crying child, a restless partner, a cat who's decided NOW is the time for zoomies across your face. You're abruptly pulled from deep sleep, heart pounding, brain foggy. The trail doesn't pause for middle-of-the-night disruptions. What you do in the next five minutes will determine how the rest of your night goes.",
+      "weekRange": [1, 8],
+      "probability": 0.35,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Comfort them quickly, then return to bed without touching any screens",
+          "effects": {
+            "energy": 0,
+            "willpower": 5,
+            "sleepDebt": 1,
+            "companions": { "mood": 1, "energy": 0 }
+          },
+          "outcome": "You handle the situation with minimal light and fuss. Back in bed within 10 minutes, you use slow breathing to ease yourself down. You're back asleep within 20 minutes. The disruption is minimal.",
+          "explanation": "Minimising light exposure and stimulation during nighttime wake-ups preserves your melatonin levels and keeps your brain in 'sleep mode.' The faster you return to a dark, quiet environment, the more likely you are to fall back into the same sleep cycle rather than starting over.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "Since you're already awake, check your phone — maybe catch up on messages",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 3,
+            "companions": { "focus": -2, "memory": -1 }
+          },
+          "outcome": "What starts as a 'quick check' becomes a 45-minute scroll session. Your brain is now fully awake, melatonin production has been crushed by the screen light, and getting back to sleep feels impossible.",
+          "explanation": "Checking your phone during a nighttime awakening is the single fastest way to turn a minor disruption into a major one. The blue light suppresses melatonin, the content engages your prefrontal cortex, and suddenly your brain shifts from 'sleep mode' to 'alert mode.' This can add 1-2 hours to your wake period.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Move to another room to avoid further disturbance and try to sleep there",
+          "effects": {
+            "energy": -3,
+            "willpower": 0,
+            "sleepDebt": 1,
+            "companions": { "mood": 0, "energy": 0 }
+          },
+          "outcome": "The spare room is quiet and dark. It takes you a while to settle in the different bed, but you manage to get another 3 hours of decent sleep. Not your best night, but you've salvaged it.",
+          "explanation": "Moving to a different sleeping space can be a good strategy if the source of disruption is ongoing. While the 'first night effect' means slightly reduced sleep quality in unfamiliar environments, this is outweighed by removing the source of repeated awakenings.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Get frustrated and lie there stewing about the lost sleep",
+          "effects": {
+            "energy": -10,
+            "willpower": -10,
+            "sleepDebt": 3,
+            "companions": { "mood": -2, "focus": -1 }
+          },
+          "outcome": "Frustration and anger are the enemies of sleep. You lie there calculating how few hours are left, getting progressively more annoyed. Cortisol floods your system. You eventually fall asleep 90 minutes later, waking exhausted and irritable.",
+          "explanation": "Frustration about lost sleep triggers a cortisol response — your stress hormone — which is directly antagonistic to sleep. The irony of sleep-related frustration is that worrying about not sleeping is itself one of the biggest causes of not sleeping. This is the central insight of CBT-I: your reaction to wakefulness matters more than the wakefulness itself.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-new-game",
+      "name": "New Game Release",
+      "emoji": "🎮",
+      "narrative": "The game you've been waiting months for just dropped. Reviews are stellar. Your mates are already in the group chat sharing screenshots. It's 10pm — technically within your wind-down window. The controller is right there. The trail demands discipline, but this game demands to be played RIGHT NOW.",
+      "weekRange": [2, 8],
+      "probability": 0.3,
+      "choices": [
+        {
+          "label": "A",
+          "text": "\"One more level\" — you'll stop when you're tired",
+          "effects": {
+            "energy": -20,
+            "willpower": -15,
+            "sleepDebt": 5,
+            "companions": { "focus": -2, "energy": -2 }
+          },
+          "outcome": "It's 2am. 'One more level' became 'one more chapter' became 'just let me finish this boss fight.' Four hours of intense screen exposure and adrenaline later, your brain is wired. Sleep, when it finally comes, is shallow and filled with game-related dreams.",
+          "explanation": "Gaming is one of the most alerting activities possible before bed. It combines blue light, cognitive engagement, emotional arousal, and dopamine release — essentially the opposite of everything your brain needs to wind down. The 'one more level' trap exploits the same variable reward scheduling as gambling.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Set a 30-minute timer and absolutely stop when it goes off",
+          "effects": {
+            "energy": -5,
+            "willpower": 5,
+            "sleepDebt": 1,
+            "companions": { "mood": 1, "focus": 0 }
+          },
+          "outcome": "The timer goes off mid-quest and every fibre of your being wants to continue. But you stop. You do a quick wind-down and get to bed only 30 minutes late. Your sleep is slightly affected by the screen exposure, but you've proven you can set boundaries.",
+          "explanation": "Using external commitment devices (timers, alarms) is more effective than relying on willpower alone. 30 minutes of gaming will have some alerting effect, but if you follow it with a brief wind-down (10-15 minutes of dim light, no screens), your brain can transition to sleep mode. The real victory is building the 'hard stop' habit.",
+          "quality": "good"
+        },
+        {
+          "label": "C",
+          "text": "Save it for the weekend — play during daytime when it won't affect sleep",
+          "effects": {
+            "energy": 5,
+            "willpower": 10,
+            "sleepDebt": 0,
+            "companions": { "focus": 1, "energy": 1 }
+          },
+          "outcome": "You close the group chat, put the controller away, and stick to your wind-down routine. It takes genuine willpower, but you sleep perfectly. Saturday afternoon, you play for three glorious hours guilt-free.",
+          "explanation": "Delaying gratification for sleep's sake is a hallmark of mature sleep hygiene. The game isn't going anywhere — but your deep sleep and REM cycles are time-sensitive. Playing during daytime on weekends gives you the full experience without any sleep cost. This is the 'have your cake and eat it too' strategy.",
+          "quality": "optimal"
+        },
+        {
+          "label": "D",
+          "text": "Play until 1am but set your alarm earlier to compensate",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 4,
+            "companions": { "focus": -1, "energy": -2 }
+          },
+          "outcome": "You play until 1am and set your alarm for 5:30am to 'keep the same hours.' But five hours of sleep doesn't equal eight, and the early alarm cuts off your most REM-rich sleep cycles. You're a zombie all day.",
+          "explanation": "You can't compensate for a late bedtime by waking earlier — this just means less sleep. REM sleep is concentrated in the last 2-3 hours of the night, so cutting sleep short disproportionately affects memory consolidation, emotional regulation, and creativity. The maths simply doesn't work.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-emergency-deadline",
+      "name": "Emergency Deadline",
+      "emoji": "📊",
+      "narrative": "It's 8pm when the email lands: your boss needs a critical report by 8am tomorrow. You estimate it's 3-4 hours of focused work. Your bedtime is in 2 hours. The trail has thrown you an impossible choice — or has it? How you handle this reveals whether you've truly internalised the value of sleep.",
+      "weekRange": [3, 8],
+      "probability": 0.3,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Pull an all-nighter — quality work requires thorough effort",
+          "effects": {
+            "energy": -25,
+            "willpower": -15,
+            "sleepDebt": 8,
+            "companions": { "focus": -2, "memory": -2 }
+          },
+          "outcome": "You work until 5am, producing a report that you think is comprehensive. In reality, your cognitive function declined sharply after 1am — the report is wordy, unfocused, and contains errors. You're destroyed for the next two days.",
+          "explanation": "After 17 hours awake, cognitive impairment equals a blood alcohol level of 0.05%. After 24 hours, it reaches 0.1% — legally drunk in most countries. All-nighters don't produce better work; they produce more work of dramatically lower quality. Your brain literally cannot perform complex analysis without sleep.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Do 1 hour of focused work now, sleep, then finish at 5am",
+          "effects": {
+            "energy": -5,
+            "willpower": 0,
+            "sleepDebt": 2,
+            "companions": { "focus": 0, "memory": 0 }
+          },
+          "outcome": "You outline the report and complete the hardest section while you're still sharp. After 5.5 hours of sleep, you wake early and finish with a fresh brain. The final product is actually better than an all-nighter would have produced.",
+          "explanation": "Sleep, even a shortened night, allows memory consolidation — your brain literally reorganises and strengthens the neural connections formed while working. The report outline you created before sleep will be clearer and better structured when you return to it. Two focused sessions with sleep between them outperform one exhausted marathon.",
+          "quality": "good"
+        },
+        {
+          "label": "C",
+          "text": "Work efficiently for 2 hours, accept an imperfect result, and sleep by midnight",
+          "effects": {
+            "energy": 0,
+            "willpower": 5,
+            "sleepDebt": 1,
+            "companions": { "focus": 1, "memory": 1 }
+          },
+          "outcome": "You apply the 80/20 rule: two hours of focused work produces something that's 80% as good as the all-nighter version — but you're alive, functional, and coherent at the meeting. Your boss is satisfied. You're not a wreck.",
+          "explanation": "Perfectionism is the enemy of sleep. Research consistently shows that the last 20% of 'polish' on a piece of work produces diminishing returns while costing you dearly in sleep. An imperfect report delivered by a well-rested, articulate person is almost always more effective than a 'perfect' report delivered by a sleep-deprived zombie.",
+          "quality": "optimal"
+        },
+        {
+          "label": "D",
+          "text": "Panic, open the document, stare at it for hours, achieve nothing useful",
+          "effects": {
+            "energy": -15,
+            "willpower": -15,
+            "sleepDebt": 5,
+            "companions": { "focus": -2, "mood": -2 }
+          },
+          "outcome": "Paralysed by the pressure, you spend four hours producing half a page. The anxiety prevents both productive work AND sleep. You end up exhausted with an incomplete report. The worst of all worlds.",
+          "explanation": "Deadline anxiety can trigger a 'freeze' response — a state where cortisol and adrenaline are high but productive action is blocked. This is the worst possible combination for sleep: high physiological arousal with no resolution. Breaking the task into small, concrete steps (outline → section 1 → section 2) can prevent this paralysis.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "evt-fomo-party",
+      "name": "FOMO Party",
+      "emoji": "🎉",
+      "narrative": "The invite drops in your group chat: a massive party this Saturday at a legendary venue. Everyone's going. The music lineup is incredible. It doesn't even start until 10pm and will go until 2am. Your sleep schedule whimpers quietly in the corner. The trail runs through the social wilderness too — and sometimes that terrain is full of bass drops.",
+      "weekRange": [2, 8],
+      "probability": 0.3,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Skip it entirely — sleep is more important",
+          "effects": {
+            "energy": 0,
+            "willpower": 0,
+            "sleepDebt": 0,
+            "companions": { "mood": -2, "energy": 0 }
+          },
+          "outcome": "You stay home, do your wind-down routine, and sleep perfectly. But the group chat is blowing up with photos and you feel a pang of regret. Your sleep score is great. Your social score... less so.",
+          "explanation": "Skipping social events for sleep is sometimes necessary, but doing it too often can lead to isolation and low mood — both of which ironically worsen sleep. Sustainable sleep hygiene must coexist with a fulfilling social life. If you find yourself always choosing sleep over socialising, it may be worth examining that pattern.",
+          "quality": "okay"
+        },
+        {
+          "label": "B",
+          "text": "Go but leave at 11pm — enjoy the first hour, then protect your sleep",
+          "effects": {
+            "energy": -3,
+            "willpower": 5,
+            "sleepDebt": 1,
+            "companions": { "mood": 2, "energy": 0 }
+          },
+          "outcome": "You turn up, have a brilliant first hour of music and friends, then quietly slip away. You're in bed by midnight — later than ideal but manageable. The social buzz actually helps you feel relaxed and happy as you drift off.",
+          "explanation": "The 'strategic exit' is a powerful tool. Most of the social value of an event happens in the first hour — the greetings, the catching up, the shared experience. Leaving early lets you participate without the sleep devastation of staying until 2am. It's a skill worth practising.",
+          "quality": "good"
+        },
+        {
+          "label": "C",
+          "text": "Stay the whole time — you'll recover tomorrow",
+          "effects": {
+            "energy": -20,
+            "willpower": -10,
+            "sleepDebt": 5,
+            "companions": { "mood": 1, "immunity": -2 }
+          },
+          "outcome": "You have an incredible night — the music, the friends, the energy. You get home at 3am buzzing with adrenaline and don't sleep until 4:30am. Sunday is a complete write-off and your Monday sleep is still disrupted.",
+          "explanation": "A single very late night can shift your circadian rhythm by 1-2 hours — this is called 'social jet lag.' The recovery typically takes 2-3 days, not one. Add alcohol to the mix and you've also suppressed REM sleep, impaired immune function, and disrupted your gut microbiome. The fun is real, but so is the cost.",
+          "quality": "poor"
+        },
+        {
+          "label": "D",
+          "text": "Go to the party but don't drink any alcohol",
+          "effects": {
+            "energy": -5,
+            "willpower": 5,
+            "sleepDebt": 2,
+            "companions": { "mood": 1, "immunity": 0 }
+          },
+          "outcome": "You dance, socialise, and have a great time on soda water and lime. Leaving at midnight is easier without alcohol lowering your inhibitions. Your sleep is disrupted by the late night but not compounded by alcohol's effects.",
+          "explanation": "Separating the 'late night' effect from the 'alcohol' effect is smart. A late night alone shifts your circadian rhythm, but alcohol adds REM suppression, dehydration, and rebound wakefulness on top. By staying sober, you've halved the sleep impact while keeping the full social experience. You can also drive home safely.",
+          "quality": "good"
+        }
+      ]
+    },
+    {
+      "id": "evt-stormy-night",
+      "name": "Stormy Night",
+      "emoji": "🌧️",
+      "narrative": "Thunder cracks like a whip across the sky. Lightning strobes through your curtains. Rain hammers the roof like a thousand tiny drummers who've all had too much caffeine. Your peaceful sleep environment has been invaded by nature's loudest concert. The trail doesn't care about the weather forecast — and neither does this storm.",
+      "weekRange": [1, 8],
+      "probability": 0.2,
+      "choices": [
+        {
+          "label": "A",
+          "text": "Put in earplugs or turn on white noise to mask the storm",
+          "effects": {
+            "energy": 5,
+            "willpower": 5,
+            "sleepDebt": 0,
+            "companions": { "mood": 1, "focus": 1 }
+          },
+          "outcome": "The earplugs muffle the thunder to a distant rumble and the white noise app fills in the gaps. It takes a few minutes to adjust, but soon the storm fades into background texture. You sleep surprisingly well.",
+          "explanation": "Earplugs and white noise are evidence-based tools for managing sleep-disrupting noise. White noise works by raising the 'auditory threshold' — the volume a sound needs to reach before it wakes you. It doesn't eliminate noise, but it smooths out the sudden spikes (like thunder) that jolt you awake.",
+          "quality": "optimal"
+        },
+        {
+          "label": "B",
+          "text": "Lie awake stressed and anxious about the noise",
+          "effects": {
+            "energy": -15,
+            "willpower": -10,
+            "sleepDebt": 3,
+            "companions": { "mood": -2, "focus": -1 }
+          },
+          "outcome": "Every crack of thunder makes you flinch. You're tense, irritable, and fighting the storm instead of accepting it. The storm passes at 2am but by then your cortisol is through the roof and sleep feels impossible.",
+          "explanation": "Resistance to environmental disruption amplifies its effect. When you fight against noise, your stress response activates — cortisol rises, muscles tense, and your brain enters a hypervigilant state. The noise itself may not be enough to prevent sleep, but your reaction to it certainly is. Acceptance-based strategies consistently outperform resistance.",
+          "quality": "poor"
+        },
+        {
+          "label": "C",
+          "text": "Embrace it — rain sounds are a natural sleep aid, let the rhythm soothe you",
+          "effects": {
+            "energy": 3,
+            "willpower": 5,
+            "sleepDebt": 0,
+            "companions": { "mood": 1, "energy": 0 }
+          },
+          "outcome": "You reframe the storm from threat to comfort. The rain on the roof becomes rhythmic and soothing. You focus on the steady patter between thunder claps and find yourself surprisingly relaxed. The storm becomes a lullaby.",
+          "explanation": "Rain sounds are one of the most popular sleep aids for a reason — the consistent, rhythmic pattern of rainfall has a frequency and amplitude that naturally promotes relaxation. This is called 'pink noise' and research shows it can increase deep sleep by up to 25%. The key is psychological framing: threat vs comfort changes your physiological response entirely.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Get up and watch the storm from the window — it's pretty spectacular",
+          "effects": {
+            "energy": -3,
+            "willpower": -3,
+            "sleepDebt": 1,
+            "companions": { "mood": 0, "energy": 0 }
+          },
+          "outcome": "You spend 20 minutes watching the lightning show — it IS pretty spectacular. The novelty wears off, you return to bed, and fall asleep within 15 minutes. Not ideal, but at least you weren't lying there fighting it.",
+          "explanation": "Getting up is actually better than lying in bed frustrated (a core CBT-I principle). By choosing to get up and do something low-stimulation, you've avoided building the association between bed and wakefulness. The lightning provides some light exposure, but brief and intermittent light is far less disruptive than sustained screen light.",
+          "quality": "okay"
+        }
+      ]
+    }
+  ]
+}

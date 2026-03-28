@@ -1,0 +1,141 @@
+{
+  "week": 7,
+  "name": "The Descent",
+  "theme": "Setbacks & Resilience",
+  "trailNarrative": "The trail descends sharply now through loose scree and sudden switchbacks. This is where wagons break and spirits falter. Storms blow in without warning, children fall ill, and the best-laid plans crumble. The true test of a trail leader isn't the easy stretches — it's how you respond when everything goes sideways.",
+  "educationalBrief": "Every sleep improvement journey hits setbacks. Bad nights happen — to everyone, even excellent sleepers. The difference between people who maintain good sleep habits and those who relapse into poor patterns is how they respond to disruption. The single most important principle is this: protect your wake time above all else.\n\nWhen you sleep badly, the temptation is to sleep in, nap extensively, or go to bed much earlier the next night. While these feel helpful, they actually weaken your circadian rhythm and reduce sleep pressure for the following night, creating a vicious cycle. CBT-I research consistently shows that maintaining a consistent wake time — even after a terrible night — is the fastest path to recovery. The extra sleep pressure you accumulate will make the next night's sleep deeper and more consolidated.\n\nRevenge bedtime procrastination is one of the most common modern sleep saboteurs. After a demanding day where you had no control over your time, staying up late feels like reclaiming freedom. But this 'revenge' is directed at your future self. Recognising the pattern is the first step — once you can name what's happening, you can choose a response that actually serves your wellbeing rather than undermining it.",
+  "questions": [
+    {
+      "id": "w7q1",
+      "text": "What is 'revenge bedtime procrastination'?",
+      "choices": [
+        { "label": "A", "text": "Deliberately waking up early to punish yourself for sleeping too late", "correct": false },
+        { "label": "B", "text": "Staying up late to reclaim personal time after a demanding day, sacrificing sleep for a feeling of control over your own life", "correct": true },
+        { "label": "C", "text": "Going to bed angry after an argument, which disrupts sleep quality", "correct": false },
+        { "label": "D", "text": "A clinical term for insomnia caused by shift work", "correct": false }
+      ],
+      "explanation": "Revenge bedtime procrastination (報復性熬夜, originally a Chinese internet term) describes the behaviour of sacrificing sleep to reclaim leisure time after a day with little personal freedom. Research by Kroese et al. (2016) in Frontiers in Psychology found it's most common in people with demanding schedules and high daily stress. It's driven by a genuine emotional need for autonomy, but the solution is to build personal time into the daytime schedule rather than stealing it from sleep.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w7q2",
+      "text": "When travelling east across 3 time zones, what's the best adjustment strategy?",
+      "choices": [
+        { "label": "A", "text": "Stay on your home time zone throughout the trip", "correct": false },
+        { "label": "B", "text": "Take sleeping pills for the first three nights to force the new schedule", "correct": false },
+        { "label": "C", "text": "Gradually shift your schedule 30–60 minutes earlier per day in advance, seek morning light at your destination, and avoid afternoon naps", "correct": true },
+        { "label": "D", "text": "Sleep as much as possible on the plane and then stay up all night at your destination to reset", "correct": false }
+      ],
+      "explanation": "Eastward travel requires advancing your circadian clock, which is harder than delaying it (westward). The suprachiasmatic nucleus can only shift approximately 1 hour per day naturally. Pre-adjusting by 30–60 minutes earlier each day before departure gives your body a head start. At your destination, morning light exposure is the most powerful circadian synchroniser, anchoring your clock to local time. Afternoon naps, while tempting, reduce sleep pressure and delay adjustment. Huberman recommends strategic light exposure as the primary tool for jet lag management.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w7q3",
+      "text": "After a bad night's sleep, what is the WORST thing to do the next day?",
+      "choices": [
+        { "label": "A", "text": "Get some morning sunlight to reinforce your circadian rhythm", "correct": false },
+        { "label": "B", "text": "Sleep in significantly the next morning — it disrupts your circadian anchor and reduces sleep pressure for the following night", "correct": true },
+        { "label": "C", "text": "Avoid caffeine after 2pm as usual", "correct": false },
+        { "label": "D", "text": "Go to bed at your normal bedtime that evening", "correct": false }
+      ],
+      "explanation": "Sleeping in after a bad night feels instinctive but is counterproductive. It shifts your circadian rhythm later (making the next night's sleep onset harder), reduces the adenosine sleep pressure that would otherwise build up to give you excellent sleep the following night, and begins a cycle of irregular timing. CBT-I protocols are emphatic: maintain your wake time. One bad night followed by a consistent wake time almost always produces a better-than-average night of sleep the next evening, because the accumulated sleep pressure drives deeper, more consolidated sleep.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w7s1",
+      "title": "The Sick Child",
+      "narrative": "A fever has struck the youngest member of your party. At 2am, they wake crying and distressed. You rise immediately — there's no question of ignoring a sick child. An hour of cool compresses, gentle words, and watchful care follows. By 3am, the little one is finally settled. But now you're wide awake, mind buzzing, and the night stretches out ahead of you.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Since you're already awake, grab your phone and scroll to pass the time",
+          "effects": { "energy": -5, "willpower": -3, "sleepDebt": 1.5, "companions": { "focus": -1, "mood": -1, "energy": -1 } },
+          "outcome": "The blue glow of the screen is oddly comforting at 3am. You check the news, social media, messages — an endless scroll of nothing important. But each tap and swipe sends a wake signal to your brain. An hour later, you're more alert than when you started. The remaining sleep, when it finally comes, is shallow and fragmented.",
+          "explanation": "Using screens during middle-of-the-night awakenings is one of the most common and damaging sleep mistakes. The blue light suppresses whatever melatonin remains, and the cognitive stimulation activates your cortex. CBT-I protocols recommend keeping the environment dark and unstimulating during nighttime awakenings. If you must be awake, dim lighting and a boring activity (reading a dull book) are far better than screens.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Comfort the child, then return to bed in darkness with a simple breathing exercise",
+          "effects": { "energy": 5, "willpower": 5, "sleepDebt": -0.5, "companions": { "energy": 1, "mood": 1, "immunity": 1 } },
+          "outcome": "Once the child is settled, you return to your dark, quiet bedroll. Rather than chasing sleep, you begin a slow breathing pattern — in for four, out for eight. You don't try to sleep. You just breathe. Within twenty minutes, sleep reclaims you. The remaining hours are surprisingly restorative. Dawn arrives and you feel... okay. Not perfect, but functional.",
+          "explanation": "Returning to a dark, non-stimulating environment and using a relaxation technique maximises your chance of quality sleep in the remaining hours. The extended exhale breathing pattern activates the parasympathetic nervous system, and importantly, removing the pressure to sleep (by focusing on breathing instead) paradoxically makes sleep more likely. Even 3–4 hours of quality sleep after a disruption provides meaningful cognitive restoration.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Move to the couch and watch something to help you drift off",
+          "effects": { "energy": -5, "willpower": -3, "sleepDebt": 1, "companions": { "focus": -1, "mood": -1 } },
+          "outcome": "You settle on the couch with a blanket and turn on something 'easy' to watch. But the TV is stimulating despite your intentions, and the couch isn't comfortable enough for proper sleep. You doze fitfully between episodes, never reaching deep sleep. Morning finds you stiff, groggy, and worse off than if you'd simply returned to bed.",
+          "explanation": "Television, like all screens, suppresses melatonin and stimulates the brain. Additionally, sleeping on the couch fragments sleep due to physical discomfort and an unfamiliar sleeping environment. The combination of light exposure, cognitive stimulation, and poor sleeping position means the 'rest' you get is largely superficial Stage 1 sleep with minimal restorative value.",
+          "quality": "poor"
+        },
+        {
+          "label": "D",
+          "text": "Stay in bed and try to 'make up' the lost sleep by sleeping until noon",
+          "effects": { "energy": -3, "willpower": -5, "sleepDebt": 1, "companions": { "energy": -1, "focus": -1, "mood": -1 } },
+          "outcome": "You sleep through the morning, finally rising at noon feeling groggy and disoriented. The extra sleep felt necessary, but something is off. That evening, your normal bedtime arrives and you're not tired at all. You lie awake until 1am, effectively shifting your entire schedule. One bad night has now become two.",
+          "explanation": "Sleeping in dramatically after a disrupted night is the single most common mistake in sleep recovery. It shifts your circadian rhythm later, reduces adenosine sleep pressure for the coming night, and begins a cascading cycle of irregular sleep. CBT-I research by Espie (2002) demonstrates that maintaining wake time — even when painfully tired — produces better sleep the following night because the accumulated sleep debt drives deeper, more efficient sleep.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "w7s2",
+      "title": "Revenge Procrastination",
+      "narrative": "It's been a gruelling day on the trail. You drove the wagon through mud, mediated a dispute, rationed supplies, and managed everyone's needs from dawn to dusk. The children are finally asleep at 9pm. For the first time all day, the silence belongs to you. This is YOUR time. But the clock is ticking toward your 10:30pm bedtime, and you know what the wise choice is...",
+      "choices": [
+        {
+          "label": "A",
+          "text": "'Just one more episode' — you binge until midnight",
+          "effects": { "energy": -8, "willpower": -5, "sleepDebt": 2, "companions": { "energy": -2, "focus": -1, "mood": -1, "memory": -1 } },
+          "outcome": "One episode becomes two, then three. Each cliffhanger whispers 'just one more.' By midnight, you've reclaimed two hours of personal time but mortgaged tomorrow's energy. The satisfaction fades quickly as you lie in bed knowing the alarm will be merciless. The trail doesn't care that you needed 'me time.'",
+          "explanation": "This is classic revenge bedtime procrastination. The emotional reward of personal time is real but fleeting, while the sleep cost compounds. Research shows that the perceived restoration from leisure activities is dramatically reduced when it comes at the expense of sleep. You're essentially paying tomorrow's energy for tonight's entertainment — a terrible exchange rate. The key insight is that this behaviour stems from a genuine need that should be addressed by restructuring daytime priorities, not by raiding sleep.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Acknowledge the feeling, honour it, and go to bed at 10:30 as planned",
+          "effects": { "energy": 8, "willpower": -3, "sleepDebt": -1, "companions": { "energy": 2, "focus": 1, "mood": 1, "memory": 1 } },
+          "outcome": "It takes real strength to close the book, turn off the lamp, and choose sleep. There's a pang of loss — the quiet hours feel stolen from you. But you know this is the wise choice. Sleep comes quickly, and tomorrow you wake clear-headed and capable. The trail is long; you'll need this energy.",
+          "explanation": "This is the optimal sleep choice, though it comes at a willpower cost. Recognising revenge bedtime procrastination and choosing sleep anyway requires significant self-regulation. Over time, this gets easier as you build the habit and experience the benefits of consistent sleep. The key long-term solution, however, is restructuring your day to include personal time so that bedtime doesn't feel like a sacrifice.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Compromise: enjoy 30 more minutes of personal time, then strict cutoff at 11pm",
+          "effects": { "energy": 3, "willpower": 3, "sleepDebt": 0, "companions": { "mood": 1, "energy": 0, "focus": 0 } },
+          "outcome": "You set a timer for 30 minutes and savour the time — reading, a quiet cup of herbal tea, watching the stars. When the timer sounds, you honour it. Bed at 11pm. It's a little later than ideal, but the psychological satisfaction of personal time actually helps you relax. Sleep comes without resentment.",
+          "explanation": "A structured compromise can be an effective strategy. The key is the firm cutoff — without it, 30 minutes easily becomes two hours. Research on self-control suggests that moderate, planned indulgence is more sustainable than rigid restriction. The 30-minute delay is minor in sleep terms (especially if your wind-down routine is incorporated), and the mood benefit of personal time may actually improve sleep quality through reduced bedtime resentment.",
+          "quality": "good"
+        },
+        {
+          "label": "D",
+          "text": "Stay up until 1am — you'll call it 'self-care' and sleep in tomorrow",
+          "effects": { "energy": -10, "willpower": -5, "sleepDebt": 2.5, "companions": { "energy": -2, "focus": -2, "mood": -1, "memory": -1 } },
+          "outcome": "You claim the night as your own, watching shows and scrolling until 1am. It feels rebellious and satisfying — until the alarm screams at 6am. Or you sleep in, disrupting tomorrow's schedule too. Either way, one night of 'self-care' has created two days of impairment. Your companions look worn and worried.",
+          "explanation": "Reframing revenge bedtime procrastination as 'self-care' is a common but harmful rationalisation. True self-care improves your wellbeing; this behaviour borrows from it. Sleeping in the next morning compounds the problem by shifting your circadian rhythm. Walker emphasises that the best thing you can do for your future self is protect tonight's sleep. If you genuinely need more personal time, the solution is restructuring your day, not cannibalising your night.",
+          "quality": "poor"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "id": "w7c1",
+    "title": "Know Your Trigger",
+    "description": "Identify your biggest sleep setback trigger this week. Is it revenge procrastination? Stress-induced insomnia? Phone scrolling? A noisy environment? Write it down specifically, then write one concrete coping strategy beside it. For example: 'Trigger: scrolling social media after 10pm. Strategy: phone charges in the kitchen from 10pm onwards.' Naming the pattern is the first step to breaking it.",
+    "commitEffects": { "willpower": 5, "knowledge": 3 },
+    "deferEffects": { "willpower": -5 }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "activities": [
+    {
+      "week": 1,
+      "id": "tt-sleep-audit",
+      "title": "Sleep Environment Audit",
+      "emoji": "🔍",
+      "description": "Rate your current bedroom environment to find quick wins for better sleep.",
+      "instructions": "Rate each aspect of your bedroom from 1-5:\n\n1. **Darkness** (1=light leaks everywhere, 5=pitch black)\n2. **Temperature** (1=too hot/cold, 5=cool 18-19°C)\n3. **Noise** (1=very noisy, 5=silent or consistent white noise)\n4. **Device presence** (1=phone on pillow, 5=no devices in room)\n5. **Comfort** (1=uncomfortable mattress/pillow, 5=perfect setup)\n\nYour total out of 25 is your Environment Score.",
+      "outputPrompt": "After the player rates each item, calculate their total out of 25 and provide specific, actionable advice for any item scored 3 or below. For darkness: suggest blackout curtains or an eye mask. For temperature: suggest adjusting thermostat to 18-19°C or using a fan. For noise: suggest earplugs or a white noise machine. For devices: suggest a charging station outside the bedroom. For comfort: suggest evaluating mattress age and pillow support."
+    },
+    {
+      "week": 2,
+      "id": "tt-caffeine-audit",
+      "title": "Caffeine Audit",
+      "emoji": "☕",
+      "description": "Log your caffeine intake and discover how it might be affecting your sleep.",
+      "instructions": "For each day of the past week, log every caffeinated drink:\n\n- **What** (coffee, tea, energy drink, cola, chocolate)\n- **When** (time of day)\n- **Size** (small/medium/large)\n\nEstimated caffeine content:\n- Espresso shot: ~63mg\n- Drip coffee (250ml): ~95mg\n- Black tea (250ml): ~47mg\n- Green tea (250ml): ~28mg\n- Energy drink (250ml): ~80mg\n- Cola (375ml): ~35mg\n- Dark chocolate (30g): ~20mg\n\nThen note your usual bedtime.",
+      "outputPrompt": "Calculate the player's total daily caffeine intake and identify their last caffeine consumption time each day. Calculate the gap between last caffeine and bedtime. Flag any day where the gap is less than 8 hours (caffeine half-life is 5-7 hours). Recommend a personal caffeine cutoff time based on their bedtime. Highlight if total daily intake exceeds 400mg (recommended maximum)."
+    },
+    {
+      "week": 3,
+      "id": "tt-schedule-mapper",
+      "title": "Schedule Mapper",
+      "emoji": "📅",
+      "description": "Map your sleep schedule to uncover regularity patterns and social jet lag.",
+      "instructions": "Enter your bedtime and wake time for each day of the past week:\n\n| Day       | Bedtime | Wake Time |\n|-----------|---------|----------|\n| Monday    |         |          |\n| Tuesday   |         |          |\n| Wednesday |         |          |\n| Thursday  |         |          |\n| Friday    |         |          |\n| Saturday  |         |          |\n| Sunday    |         |          |\n\nUse 24-hour time (e.g., 22:30 for 10:30pm, 06:45 for 6:45am).",
+      "outputPrompt": "Calculate the following from the player's data:\n1. **Average bedtime** and **average wake time** across all 7 days\n2. **Average sleep duration** per night\n3. **Standard deviation** of bedtime (regularity score — lower is better, under 30 minutes is ideal)\n4. **Social jet lag** — the difference between average weekday midpoint of sleep and average weekend midpoint of sleep. Over 1 hour indicates significant social jet lag.\n5. Provide a regularity rating: Excellent (<15min SD), Good (15-30min), Fair (30-60min), Poor (>60min)\n6. If social jet lag exceeds 1 hour, explain the concept and suggest gradual weekend schedule adjustment."
+    },
+    {
+      "week": 4,
+      "id": "tt-thought-reframing",
+      "title": "Thought Reframing Journal",
+      "emoji": "💭",
+      "description": "Challenge negative sleep beliefs using CBT-I techniques.",
+      "instructions": "Write down 3 negative thoughts or beliefs you have about sleep. Common examples:\n\n- \"I'll never be able to sleep well\"\n- \"If I don't get 8 hours, tomorrow is ruined\"\n- \"I need medication to sleep\"\n- \"My brain just won't switch off\"\n- \"I've always been a bad sleeper\"\n- \"One bad night means a bad week\"\n\nFor each thought, we'll work through a CBT-I reframe:\n1. **Thought**: Your negative belief\n2. **Evidence against**: What contradicts this?\n3. **Reframe**: A more balanced, realistic version",
+      "outputPrompt": "For each of the player's 3 negative sleep thoughts, provide a structured CBT-I reframe:\n1. Acknowledge the thought is understandable and common\n2. Gently challenge it with evidence (e.g., 'You HAVE slept well before — your brain knows how')\n3. Offer a balanced reframe that isn't dismissively positive but is more realistic\n4. Explain the CBT-I principle behind the reframe\n\nExamples:\n- 'I'll never sleep well' → 'I'm learning skills that take time. Many people have improved their sleep with practice.'\n- 'Tomorrow is ruined if I don't get 8 hours' → 'One short night is uncomfortable but manageable. My body is more resilient than my anxiety suggests.'\n- 'My brain won't switch off' → 'My brain is doing what brains do — thinking. I can learn techniques to guide it towards rest.'"
+    },
+    {
+      "week": 5,
+      "id": "tt-breathing-exercise",
+      "title": "Breathing Exercise Timer",
+      "emoji": "🫁",
+      "description": "Practise the 4-7-8 breathing technique — a proven relaxation method.",
+      "instructions": "The 4-7-8 breathing technique activates your parasympathetic nervous system:\n\n**How it works:**\n1. **Breathe in** through your nose for **4 seconds**\n2. **Hold** your breath for **7 seconds**\n3. **Breathe out** slowly through your mouth for **8 seconds**\n\n**Complete 4 full cycles:**\n\n🔵 Cycle 1: Breathe in (4s) → Hold (7s) → Breathe out (8s)\n🔵 Cycle 2: Breathe in (4s) → Hold (7s) → Breathe out (8s)\n🔵 Cycle 3: Breathe in (4s) → Hold (7s) → Breathe out (8s)\n🔵 Cycle 4: Breathe in (4s) → Hold (7s) → Breathe out (8s)\n\nTotal time: approximately 76 seconds.\n\nTip: If holding for 7 seconds feels too long at first, start with 4-5-6 and work up.",
+      "outputPrompt": "Guide the player through each cycle with countdown prompts. After completion, ask them to rate their relaxation on a 1-10 scale (before and after). Explain that this technique was developed by Dr Andrew Weil and works because the extended exhale stimulates the vagus nerve, activating the parasympathetic nervous system. Encourage them to practise this every night as part of their wind-down routine — it becomes more effective with regular use. Note: if they felt dizzy, suggest the shorter 4-5-6 pattern."
+    },
+    {
+      "week": 6,
+      "id": "tt-substance-calculator",
+      "title": "Substance Impact Calculator",
+      "emoji": "🧪",
+      "description": "Calculate how caffeine and alcohol are affecting your sleep tonight.",
+      "instructions": "Enter your consumption for today:\n\n**Caffeine:**\nFor each caffeinated drink, note:\n- Type and size\n- Time consumed\n- Estimated mg (use Week 2 reference values)\n\n**Alcohol:**\nFor each alcoholic drink, note:\n- Type (beer, wine, spirits)\n- Number of standard drinks\n- Time consumed\n\n**Your planned bedtime tonight:** ___\n\nReference: 1 standard drink = 375ml mid-strength beer, 100ml wine, or 30ml spirits.",
+      "outputPrompt": "Calculate and display:\n1. **Remaining caffeine at bedtime** — use half-life of 6 hours to calculate mg remaining from each drink. Flag if total remaining exceeds 25mg.\n2. **Alcohol metabolism timeline** — the body processes roughly 1 standard drink per hour. Calculate if alcohol will still be metabolising at bedtime.\n3. **Expected REM impact** — alcohol consumed within 3 hours of bed suppresses REM sleep in the first half of the night. Quantify expected impact (mild/moderate/severe).\n4. **Expected deep sleep impact** — caffeine remaining above 25mg at bedtime reduces deep sleep by approximately 20%.\n5. Provide a combined sleep quality forecast: minimal impact / moderate impact / significant impact / severe impact."
+    },
+    {
+      "week": 7,
+      "id": "tt-setback-planning",
+      "title": "Setback Planning",
+      "emoji": "🗺️",
+      "description": "Identify your top sleep saboteurs and build a coping plan for each.",
+      "instructions": "Think about the past 6 weeks on the trail. Identify your **top 3 sleep setback triggers** — the situations that most reliably derail your sleep.\n\nCommon triggers:\n- Late-night phone scrolling\n- Work stress and racing thoughts\n- Alcohol on social occasions\n- Irregular weekend schedule\n- Caffeine too late in the day\n- Exercise too close to bedtime\n- Binge-watching TV shows\n- Hot bedroom temperature\n\nFor each trigger, write:\n1. **Trigger**: What specifically happens?\n2. **Warning sign**: How do you know it's about to happen?\n3. **Coping strategy**: One specific action you'll take instead",
+      "outputPrompt": "For each of the player's 3 triggers, validate their coping strategy and enhance it if needed. Provide an 'implementation intention' — a specific if-then plan (e.g., 'IF I find myself reaching for my phone after 10pm, THEN I will put it in the kitchen and pick up my book instead'). Research shows implementation intentions are 2-3x more effective than general goals. Also suggest a 'backup strategy' for when the first one fails. Praise specific, concrete strategies over vague ones."
+    },
+    {
+      "week": 8,
+      "id": "tt-sleep-protocol",
+      "title": "Personal Sleep Protocol Generator",
+      "emoji": "📋",
+      "description": "Compile everything you've learnt into your personalised sleep protocol.",
+      "instructions": "Let's build your personal sleep protocol using insights from the entire trail. Answer each section:\n\n**1. Schedule**\n- Ideal bedtime: ___\n- Ideal wake time: ___\n- Caffeine cutoff: ___\n- Last meal by: ___\n\n**2. Wind-Down Routine** (last 60 minutes before bed)\n- 60 min before: ___\n- 30 min before: ___\n- 15 min before: ___\n- In bed: ___\n\n**3. Environment**\n- Temperature setting: ___\n- Darkness level: ___\n- Noise management: ___\n- Device location: ___\n\n**4. Relaxation Technique**\n- Primary technique: ___\n- Backup technique: ___\n\n**5. If I Can't Sleep After 20 Minutes**\n- I will: ___\n\n**6. My Top 3 Rules**\n- Rule 1: ___\n- Rule 2: ___\n- Rule 3: ___",
+      "outputPrompt": "Compile the player's answers into a clean, formatted Personal Sleep Protocol document. Review each section for completeness and evidence-based accuracy. Gently flag any entries that conflict with sleep science (e.g., 'watch TV in bed' as a wind-down step). Add brief explanations for why each element matters. Format it as something they could print and put on their bedside table. Celebrate their journey through the trail — they now have a personalised, science-backed sleep protocol that reflects 8 weeks of learning and self-discovery."
+    }
+  ]
+}

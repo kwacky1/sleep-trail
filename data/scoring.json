@@ -1,0 +1,102 @@
+{
+  "weights": {
+    "duration": 0.25,
+    "efficiency": 0.20,
+    "regularity": 0.25,
+    "habits": 0.15,
+    "knowledge": 0.15
+  },
+  "ratings": [
+    {
+      "min": 90,
+      "max": 100,
+      "name": "Sleep Champion",
+      "emoji": "🏆",
+      "description": "You've mastered all pillars of sleep health. Your companions are thriving and you've built habits that will last a lifetime."
+    },
+    {
+      "min": 75,
+      "max": 89,
+      "name": "Well Rested",
+      "emoji": "🌟",
+      "description": "Strong sleep habits with minor areas to refine. You're sleeping well and your companions show it."
+    },
+    {
+      "min": 60,
+      "max": 74,
+      "name": "Getting There",
+      "emoji": "😴",
+      "description": "Good knowledge and growing habits, but consistency is still a challenge. Keep at it — you're on the right trail."
+    },
+    {
+      "min": 40,
+      "max": 59,
+      "name": "Sleep Deprived",
+      "emoji": "😵",
+      "description": "Some progress, but significant gaps remain. Your companions are struggling. Consider revisiting the basics."
+    },
+    {
+      "min": 0,
+      "max": 39,
+      "name": "You have died of insomnia",
+      "emoji": "💀",
+      "description": "Classic Oregon Trail ending. Your sleep debt has overwhelmed you. Time to try the trail again!"
+    }
+  ],
+  "companionThresholds": {
+    "thriving": { "min": 9, "emoji": "🟢" },
+    "good": { "min": 7, "emoji": "🟢" },
+    "stable": { "min": 5, "emoji": "🟡" },
+    "weakening": { "min": 3, "emoji": "🟠" },
+    "struggling": { "min": 1, "emoji": "🔴" },
+    "critical": { "min": 0, "emoji": "⚫" }
+  },
+  "scoreComponents": {
+    "duration": {
+      "description": "Are you getting 7-9 hours?",
+      "idealRange": [7, 9],
+      "metric": "hours per night"
+    },
+    "efficiency": {
+      "description": "Percentage of time in bed actually sleeping",
+      "idealRange": [85, 100],
+      "metric": "percentage"
+    },
+    "regularity": {
+      "description": "Consistency of bed/wake times",
+      "idealRange": [0, 30],
+      "metric": "minutes variation"
+    },
+    "habits": {
+      "description": "Caffeine timing, alcohol, screens, environment",
+      "metric": "composite from choices"
+    },
+    "knowledge": {
+      "description": "Understanding of sleep science",
+      "metric": "quiz performance"
+    }
+  },
+  "startingScores": {
+    "early-bird": {
+      "duration": 65,
+      "efficiency": 70,
+      "regularity": 75,
+      "habits": 55,
+      "knowledge": 10
+    },
+    "night-owl": {
+      "duration": 55,
+      "efficiency": 55,
+      "regularity": 45,
+      "habits": 50,
+      "knowledge": 10
+    },
+    "flexible": {
+      "duration": 60,
+      "efficiency": 60,
+      "regularity": 55,
+      "habits": 55,
+      "knowledge": 10
+    }
+  }
+}

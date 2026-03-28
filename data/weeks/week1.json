@@ -1,0 +1,141 @@
+{
+  "week": 1,
+  "name": "Setting Out",
+  "theme": "Sleep Assessment & Awareness",
+  "trailNarrative": "The wagon wheels creak as your party sets out from Independence, Missouri. Before you can survive the trail ahead, you need to take stock of your supplies — and your sleep. Many travellers fail not from lack of courage, but from not understanding the terrain they're crossing.",
+  "educationalBrief": "Sleep is not a single, uniform state. Each night, your brain cycles through distinct stages — light sleep (NREM 1-2), deep sleep (NREM 3), and REM sleep — in roughly 90-minute cycles. A healthy adult completes 4 to 6 of these cycles per night. Deep sleep dominates the first half of the night and is critical for physical recovery, immune function, and memory consolidation. REM sleep, which increases in the second half, handles emotional processing and creative problem-solving.\n\nUnderstanding your sleep means assessing four dimensions: Quality (how restorative it feels), Quantity (total hours), Regularity (consistency of timing), and Timing (alignment with your circadian rhythm) — the QQRT framework. Most people focus only on quantity, but research from Walker and others shows that regularity and timing are equally powerful predictors of health outcomes.\n\nThis week is about honest assessment. Before you can improve your sleep, you need to understand where you actually are — not where you think you are. Track your patterns, notice your habits, and prepare for the journey ahead.",
+  "questions": [
+    {
+      "id": "w1q1",
+      "text": "How many complete sleep cycles does a healthy adult typically go through per night?",
+      "choices": [
+        { "label": "A", "text": "1-2 cycles of about 3 hours each", "correct": false },
+        { "label": "B", "text": "4-6 cycles of about 90 minutes each", "correct": true },
+        { "label": "C", "text": "8 cycles of about 60 minutes each", "correct": false },
+        { "label": "D", "text": "2-3 cycles of about 2 hours each", "correct": false }
+      ],
+      "explanation": "A healthy adult cycles through NREM 1, NREM 2, NREM 3 (deep sleep), and REM sleep approximately every 90 minutes, completing 4-6 full cycles per night. This architecture is well-documented in Walker's 'Why We Sleep' and is fundamental to understanding why both sleep duration and continuity matter.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w1q2",
+      "text": "Which sleep stage is most important for physical recovery and immune function?",
+      "choices": [
+        { "label": "A", "text": "REM sleep — it handles all bodily repair", "correct": false },
+        { "label": "B", "text": "NREM 1 — the lightest stage does the heavy lifting", "correct": false },
+        { "label": "C", "text": "NREM 3 (deep sleep) — it dominates the first half of the night", "correct": true },
+        { "label": "D", "text": "All stages contribute equally to physical recovery", "correct": false }
+      ],
+      "explanation": "NREM 3, also called slow-wave or deep sleep, is when the body releases growth hormone, repairs tissue, and strengthens the immune system. It dominates the first half of the night, which is why cutting sleep short from the front end (late bedtime) is especially damaging to physical recovery. Walker's research shows that losing even one hour of deep sleep measurably reduces immune cell activity.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w1q3",
+      "text": "What does the 'R' in the QQRT sleep assessment framework stand for?",
+      "choices": [
+        { "label": "A", "text": "Restfulness — how refreshed you feel on waking", "correct": false },
+        { "label": "B", "text": "REM — the amount of dream sleep you get", "correct": false },
+        { "label": "C", "text": "Regularity — maintaining consistent bed and wake times", "correct": true },
+        { "label": "D", "text": "Recovery — how well your body repairs overnight", "correct": false }
+      ],
+      "explanation": "QQRT stands for Quality, Quantity, Regularity, and Timing. Regularity — keeping consistent sleep and wake times — is arguably the most underrated factor. Research published in the journal Sleep (2023) found that irregular sleepers had significantly higher risks of cardiovascular disease and metabolic disorders, independent of how many hours they slept.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w1s1",
+      "title": "Sunday Scaries",
+      "narrative": "The sun sets on a lazy weekend at camp. You've been rising at 10am for two days straight, living the good life — but tomorrow the trail master blows the horn at dawn. Your usual wake time is 7am for the Monday march. The gap between your weekend lie-ins and your weekday schedule looms like a river crossing without a ford.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Set your alarm for 6am to 'get ahead' of the week",
+          "effects": { "energy": -10, "willpower": -5, "sleepDebt": 1.5, "companions": { "mood": -1 } },
+          "outcome": "You set the alarm aggressively early, but after two days of sleeping till 10am, your body clock is shifted. You toss and turn, finally falling asleep after midnight, then the 6am alarm hits like a sledgehammer. You're exhausted and irritable before the week even begins.",
+          "explanation": "Overcorrecting by setting an alarm much earlier than needed creates acute sleep deprivation. Your circadian rhythm can only shift by about 1 hour per day. A 4-hour jump is physiologically unrealistic and will leave you sleep-deprived and miserable.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Split the difference — set alarm for 7:30am, close to your normal time",
+          "effects": { "energy": 5, "willpower": 5, "sleepDebt": -0.5, "companions": { "focus": 1, "mood": 1 } },
+          "outcome": "You set the alarm for 7:30am — only 30 minutes off your weekday target. It's a bit tough after the weekend shift, but manageable. By Monday morning, you're back in rhythm with minimal disruption. The wagon train rolls out smoothly.",
+          "explanation": "Splitting the difference minimises social jet lag while being realistic about your shifted clock. Huberman recommends keeping weekend wake times within 30-60 minutes of weekday times. This small compromise protects your circadian rhythm without being punishing.",
+          "quality": "good"
+        },
+        {
+          "label": "C",
+          "text": "Go to bed super early at 8pm to 'bank' sleep",
+          "effects": { "energy": -5, "willpower": -5, "sleepDebt": 0.5, "companions": { "mood": -1 } },
+          "outcome": "You crawl into bed at 8pm, but you're not remotely tired. You lie there for two hours staring at the canvas ceiling of your wagon, growing increasingly frustrated. When sleep finally comes, it's shallow and restless. The early start doesn't feel like a fresh beginning.",
+          "explanation": "You cannot force sleep onset earlier than your circadian rhythm allows. Sleep pressure (adenosine) and your circadian clock both need to align. Going to bed before you're sleepy builds a negative association between bed and wakefulness — a core principle of stimulus control in CBT-I.",
+          "quality": "poor"
+        },
+        {
+          "label": "D",
+          "text": "Take melatonin at 9pm and hope for the best",
+          "effects": { "energy": 0, "willpower": -2, "sleepDebt": 0, "companions": { "focus": 0, "mood": 0 } },
+          "outcome": "The melatonin makes you slightly drowsy, but it's not a sledgehammer. You fall asleep around 10:30pm — not terrible, but the underlying circadian shift from the weekend isn't really addressed. Tomorrow will still feel rough.",
+          "explanation": "Melatonin can mildly shift circadian timing when used strategically (0.5-1mg, 2-3 hours before desired bedtime), but it's not a sleeping pill. It signals 'darkness' to your brain, not 'sleep now'. Without addressing the root issue — the 3-hour weekend shift — it's a band-aid, not a solution.",
+          "quality": "okay"
+        }
+      ]
+    },
+    {
+      "id": "w1s2",
+      "title": "The Baseline",
+      "narrative": "A fellow traveller rides up alongside your wagon with exciting news — there's a travelling show passing through the next settlement, but it doesn't start until 10:30pm. You've been keeping a steady camp routine with an 11pm lights-out. The trail stretches long tomorrow, and your choices tonight will set the tone for the days ahead.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Go and enjoy the show — one night won't hurt",
+          "effects": { "energy": -3, "willpower": 0, "sleepDebt": 0.5, "companions": { "mood": 2, "focus": -1 } },
+          "outcome": "You head out with your companion and enjoy a rollicking good time. The show runs till midnight, and by the time you're back at camp it's 12:30am. Tomorrow morning is sluggish, but your spirits are high and the memory is worth it.",
+          "explanation": "One late night has a modest impact on sleep architecture — you'll lose some deep sleep from the first cycle but recover most of it. The social connection and enjoyment have genuine health benefits. The key is that this remains occasional, not habitual. Flexibility within a generally consistent schedule is healthy.",
+          "quality": "okay"
+        },
+        {
+          "label": "B",
+          "text": "Politely decline and stick to your routine",
+          "effects": { "energy": 5, "willpower": 5, "sleepDebt": -0.5, "companions": { "mood": -1, "focus": 1 } },
+          "outcome": "You wave them off with a smile and settle into your bedroll at the usual time. Sleep comes easily and deeply. Tomorrow morning you're sharp as a tack — but your companion mentions they had a great time without you, and you feel a small pang of missing out.",
+          "explanation": "Protecting your sleep schedule is the optimal choice for sleep health, and consistency is the most powerful tool in your kit. However, rigid avoidance of all social activity can increase isolation and reduce quality of life. The best sleep strategy is one you can sustain — and that means occasional flexibility.",
+          "quality": "good"
+        },
+        {
+          "label": "C",
+          "text": "Go but leave halfway through the show",
+          "effects": { "energy": 0, "willpower": -3, "sleepDebt": 0, "companions": { "mood": -1, "focus": 0 } },
+          "outcome": "You arrive at the show but slip out at 11:15pm, just as things are getting good. You're back at camp by 11:30 — not terrible — but you feel oddly unsatisfied. You got neither a full night's entertainment nor a full night's sleep routine. The worst of both worlds.",
+          "explanation": "Half-measures often satisfy neither goal. If you're going to attend a social event, committing to it and managing the sleep impact is often better than an awkward early exit that leaves you feeling deprived on both fronts. The stress of the compromise can itself impair sleep onset.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Go to the show and sleep in tomorrow to compensate",
+          "effects": { "energy": -5, "willpower": -5, "sleepDebt": 1.5, "companions": { "mood": 1, "focus": -2 } },
+          "outcome": "You enjoy the full show, roll into camp at 1am, and silence your alarm. You sleep till 9:30am and feel groggy all day. Worse, that night you can't fall asleep until midnight again — the late morning light exposure has shifted your entire clock. The wagon train moves on without you keeping pace.",
+          "explanation": "Sleeping in to 'recover' from a late night is one of the most common and damaging sleep mistakes. It shifts your circadian rhythm later, creating a cascade effect. Walker's research shows that maintaining a consistent wake time — even after a short night — preserves your sleep architecture far better than compensatory lie-ins.",
+          "quality": "poor"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "id": "w1c1",
+    "title": "Discover Your Natural Wake Time",
+    "description": "This week, note your natural wake time on 2 days without an alarm. Choose days where you can afford to wake freely — weekends, days off, or holidays. Record the time you naturally open your eyes and feel alert. This reveals your body's true sleep need and your circadian preference. If you consistently wake after 8.5 hours, your body likely needs that much. If you spring up after 7, that may be your sweet spot.",
+    "commitEffects": { "willpower": 5, "knowledge": 3 },
+    "deferEffects": { "willpower": -5 }
+  }
+}

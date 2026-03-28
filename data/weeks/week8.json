@@ -1,0 +1,141 @@
+{
+  "week": 8,
+  "name": "Restful Peak",
+  "theme": "Consolidation & Long-Term Plan",
+  "trailNarrative": "At last, the trail crests the final ridge and the valley below opens wide — green, peaceful, and golden in the morning light. Your party has endured mountains, deserts, storms, and sickness. You've arrived not just at a destination, but at a deeper understanding of the rhythm your body has always known. The trail ends here, but the journey of sleep continues for life.",
+  "educationalBrief": "Over the past eight weeks, you've built knowledge across every major pillar of sleep health. Now it's time to consolidate that knowledge into a sustainable, personalised protocol. The QQRT framework — Quality, Quantity, Regularity, and Timing — provides a comprehensive model for evaluating your sleep health, drawing from the research of Matthew Walker and Andrew Huberman.\n\nQuantity means getting sufficient sleep (7–9 hours for most adults). Quality means that sleep is consolidated, with adequate time in each stage — particularly deep sleep and REM. Regularity means consistent bed and wake times, ideally within a 30-minute window every day including weekends. And Timing means aligning your sleep with your chronotype and the natural light-dark cycle. Of these four pillars, regularity has emerged as arguably the strongest predictor of long-term health outcomes.\n\nKnowing when to seek professional help is equally important. If you've maintained good sleep hygiene for three months and still struggle, there may be an underlying condition — sleep apnoea, restless legs syndrome, or chronic insomnia — that requires clinical attention. CBT-I (Cognitive Behavioural Therapy for Insomnia) is the gold-standard treatment for chronic insomnia, recommended as first-line therapy over medication by every major medical body. Good sleep is not a luxury; it is a fundamental pillar of health, as critical as nutrition and exercise.",
+  "questions": [
+    {
+      "id": "w8q1",
+      "text": "What are the four pillars of the QQRT sleep health framework?",
+      "choices": [
+        { "label": "A", "text": "Quiet, Quick, Restful, Thorough", "correct": false },
+        { "label": "B", "text": "Quality, Quantity, Regularity, Timing — the comprehensive sleep health model", "correct": true },
+        { "label": "C", "text": "Quietness, Quickness, Routine, Temperature", "correct": false },
+        { "label": "D", "text": "Quality, Quantity, REM, Temperature", "correct": false }
+      ],
+      "explanation": "The QQRT framework, championed by Walker and Huberman, provides a holistic model for sleep health. Quality refers to sleep depth and continuity. Quantity means sufficient duration (7–9 hours for adults). Regularity — keeping consistent bed and wake times — has emerged as the strongest single predictor of health outcomes in large-scale studies. Timing means aligning sleep with your circadian biology. Focusing on just one (e.g., quantity) while ignoring others yields incomplete benefits.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w8q2",
+      "text": "What are warning signs that you should seek professional help for sleep problems?",
+      "choices": [
+        { "label": "A", "text": "Having one or two bad nights per month — this indicates a serious problem", "correct": false },
+        { "label": "B", "text": "Feeling slightly tired on Monday mornings after a weekend of late nights", "correct": false },
+        { "label": "C", "text": "Consistent loud snoring with pauses, insomnia lasting more than 3 months despite good habits, excessive daytime sleepiness despite adequate time in bed, or sleep significantly impacting daily function", "correct": true },
+        { "label": "D", "text": "Dreaming vividly — this suggests abnormal brain activity during sleep", "correct": false }
+      ],
+      "explanation": "Occasional bad nights are completely normal. However, certain patterns warrant professional evaluation: loud snoring with breathing pauses suggests obstructive sleep apnoea (affecting ~10% of adults), chronic insomnia persisting beyond 3 months despite good sleep hygiene may require CBT-I, excessive daytime sleepiness despite adequate time in bed could indicate a sleep disorder, and any sleep problem significantly impacting work or relationships deserves clinical attention. Vivid dreaming is normal and healthy — it indicates robust REM sleep.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    },
+    {
+      "id": "w8q3",
+      "text": "Which of these sleep habits has the MOST evidence for long-term health benefits?",
+      "choices": [
+        { "label": "A", "text": "Taking melatonin supplements every night", "correct": false },
+        { "label": "B", "text": "Sleeping exactly 8 hours regardless of how you feel", "correct": false },
+        { "label": "C", "text": "Maintaining a consistent wake time 7 days a week — regularity is the strongest predictor of sleep health outcomes", "correct": true },
+        { "label": "D", "text": "Sleeping in a completely silent room with no sound at all", "correct": false }
+      ],
+      "explanation": "A landmark 2023 study in the journal Sleep analysing over 60,000 participants found that sleep regularity was a stronger predictor of mortality risk than sleep duration. Maintaining a consistent wake time anchors your circadian rhythm, optimises your cortisol awakening response, and ensures reliable sleep pressure buildup. Walker and Huberman both emphasise that if you can only control one variable, make it your wake time — the rest of your sleep architecture will organise around that anchor.",
+      "effects": {
+        "correct": { "knowledge": 5 },
+        "incorrect": { "knowledge": 2 }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "w8s1",
+      "title": "The Final Test",
+      "narrative": "It's a perfect storm on the last stretch of the trail. A supply deadline looms at the next settlement, a fellow traveller is celebrating their birthday at the tavern tonight, the summer heat has turned your wagon into an oven, and your mind is heavy with worry about the road ahead. Every lesson you've learned across eight weeks is being tested at once. What kind of trail leader are you?",
+      "choices": [
+        {
+          "label": "A",
+          "text": "All-nighter working, drinks at the birthday, no preparation — wing it",
+          "effects": { "energy": -15, "willpower": -10, "sleepDebt": 3, "companions": { "energy": -2, "focus": -2, "mood": -2, "immunity": -2, "memory": -2 } },
+          "outcome": "You try to do everything and master nothing. The all-nighter leaves you shattered, the drinks compound the damage, and your hot, unprepared sleeping environment seals the fate. By morning, you're a hollow shell — every companion is suffering, every system compromised. The trail has broken you because you forgot everything it taught.",
+          "explanation": "This represents the complete abandonment of sleep hygiene under pressure — the opposite of everything learned over eight weeks. The combination of total sleep deprivation, alcohol, thermal discomfort, and stress creates a catastrophic compound effect. Walker's research shows that these factors don't merely add together — they multiply, each one amplifying the damage of the others. This is the scenario that separates knowledge from practice.",
+          "quality": "poor"
+        },
+        {
+          "label": "B",
+          "text": "Prioritise: finish work early, attend the birthday briefly with no alcohol, prepare a cool bedroom, do breathing exercises before sleep",
+          "effects": { "energy": 10, "willpower": 10, "sleepDebt": -1.5, "companions": { "energy": 2, "focus": 2, "mood": 2, "immunity": 1, "memory": 2 } },
+          "outcome": "You plan your day like a seasoned trail leader. Work is done by 6pm with focused effort. You attend the celebration for an hour, enjoying ginger beer and good company. Back at camp, you've rigged a shade cloth and dampened the canvas for cooling. A wind-down routine, breathing exercises, and lights out at your usual time. Sleep is deep and restorative. You've applied everything — and it works.",
+          "explanation": "This is the mastery scenario — applying every lesson from the trail simultaneously. Time management prevents the all-nighter, brief social attendance with no alcohol preserves both connection and sleep, environmental preparation addresses temperature, and a structured wind-down with breathing exercises manages stress. Each individual habit is modest; their combined effect is transformative. This is what sustainable sleep health looks like in the real world.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Skip all social events, just work and crash — sleep is all that matters",
+          "effects": { "energy": 3, "willpower": -3, "sleepDebt": -0.5, "companions": { "energy": 1, "focus": 1, "mood": -2, "immunity": 0 } },
+          "outcome": "You barricade yourself in, finish the work, and go to bed early. Sleep is decent — but something's missing. The isolation weighs on you, and your companions' birthday celebration happened without you. Sleep is protected, but at the cost of connection. A rigid approach is better than chaos, but the best leaders find balance.",
+          "explanation": "While this protects sleep quantity and basic quality, it reveals an overly rigid approach to sleep hygiene. Research consistently shows that social connection is itself a health behaviour — loneliness and isolation increase cortisol, inflammation, and long-term mortality risk. The optimal approach integrates sleep health with a full life rather than sacrificing one for the other. Flexibility within structure is the hallmark of sustainable habits.",
+          "quality": "okay"
+        },
+        {
+          "label": "D",
+          "text": "Try to do everything — work late, stay for the whole party, manage it all somehow",
+          "effects": { "energy": -10, "willpower": -5, "sleepDebt": 2, "companions": { "energy": -1, "focus": -2, "mood": -1, "immunity": -1, "memory": -1 } },
+          "outcome": "You overcommit on every front. Work drags past 9pm, you rush to the party and have 'just a couple,' stumble back to an unprepared camp at midnight, and lie awake in the heat, stressed and overstimulated. Nothing was done well. The trail's final lesson: you can't pour from an empty cup.",
+          "explanation": "Overcommitment without prioritisation is one of the most common real-world sleep destroyers. The desire to 'have it all' leads to doing everything poorly. Sleep science teaches that trade-offs are inevitable — the skill is making them consciously rather than letting circumstances decide for you. Planning, prioritising, and accepting that some things must be scaled back is not weakness; it's wisdom.",
+          "quality": "poor"
+        }
+      ]
+    },
+    {
+      "id": "w8s2",
+      "title": "The Sleep Protocol",
+      "narrative": "The trail is behind you now. Standing at the edge of the settlement, looking back at the mountains and deserts you've crossed, you reflect on everything you've learned. Your companions gather around the fire one last time. 'What will you carry forward?' they ask. 'What will guide you from here?' This is the moment to choose the philosophy that will shape your nights for years to come.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Strict 8-hour rule above all else — duration is king",
+          "effects": { "energy": 3, "willpower": 0, "sleepDebt": 0, "companions": { "energy": 1, "focus": 0, "mood": -1, "memory": 0 } },
+          "outcome": "You commit to 8 hours in bed every night, no exceptions. It's a solid foundation, but it misses the bigger picture. Some nights you lie awake for an hour, still 'in bed' but not sleeping. Weekday and weekend times drift. Duration alone, without regularity and quality, is an incomplete map for the trail ahead.",
+          "explanation": "Focusing solely on sleep duration neglects three of the four QQRT pillars. Time in bed is not the same as time asleep — spending 8 hours in bed with poor sleep efficiency (tossing, waking, lying awake) can be worse than 7 hours of consolidated, high-quality sleep. The regularity of your schedule, the timing relative to your circadian rhythm, and the quality of sleep stages all matter as much as — or more than — raw hours.",
+          "quality": "okay"
+        },
+        {
+          "label": "B",
+          "text": "QQRT balance with consistent wake time as the anchor — Quality, Quantity, Regularity, and Timing working together",
+          "effects": { "energy": 10, "willpower": 10, "sleepDebt": -1, "companions": { "energy": 2, "focus": 2, "mood": 2, "immunity": 1, "memory": 2 } },
+          "outcome": "You choose the balanced path. A consistent wake time anchors your days. A wind-down routine guards your evenings. Caffeine has its cutoff, exercise its window, and your bedroom is a cool, dark sanctuary. You hold it all loosely enough to bend but firmly enough to endure. Your companions thrive. The trail taught you well.",
+          "explanation": "This represents the complete integration of all eight weeks of learning. The QQRT framework ensures no pillar is neglected, and anchoring everything to a consistent wake time leverages the single most powerful sleep habit available. The 2023 study in Sleep (60,000+ participants) confirmed that sleep regularity is a stronger predictor of mortality than duration. This approach is sustainable because it's structured yet flexible — the hallmark of lasting behaviour change.",
+          "quality": "optimal"
+        },
+        {
+          "label": "C",
+          "text": "Whatever feels right each night — go with the flow, no rigid rules",
+          "effects": { "energy": -5, "willpower": -5, "sleepDebt": 1, "companions": { "energy": -1, "focus": -1, "mood": -1, "memory": -1 } },
+          "outcome": "Without structure, old habits creep back within weeks. Monday you sleep at 10pm, Thursday at 1am, Sunday at 11pm. Your body never knows what to expect. The circadian rhythm you carefully built over eight weeks begins to fragment. Good intentions without a system dissolve like morning mist on the trail.",
+          "explanation": "Intuitive sleep scheduling sounds appealing but fails in practice for most people. Without external structure, bedtimes tend to drift later (humans have a natural tendency toward phase delay), and the resulting irregularity disrupts circadian function. Research by Phillips et al. (2017) demonstrated that irregular sleep patterns are associated with poorer academic performance, worse mood, and higher rates of metabolic disease — even when total sleep duration is adequate.",
+          "quality": "poor"
+        },
+        {
+          "label": "D",
+          "text": "Intense weekend catch-up sleeping to balance weekday short sleep",
+          "effects": { "energy": -5, "willpower": -3, "sleepDebt": 1.5, "companions": { "energy": -1, "focus": -1, "mood": -1, "immunity": -1 } },
+          "outcome": "You settle into a pattern: five hours on weeknights, ten on weekends. It feels manageable at first, but your body is perpetually confused. Monday mornings are brutal. By Wednesday you're running on fumes. The weekends feel like recovery rather than life. Your companions call this 'social jet lag' — and they're right to be worried.",
+          "explanation": "Social jet lag — the discrepancy between weekday and weekend sleep schedules — has been linked to increased cardiovascular risk, metabolic dysfunction, and poorer mental health outcomes (Wittmann et al., 2006). Weekend catch-up sleep does not fully restore the cognitive deficits accumulated during the week, and the irregular schedule prevents your circadian system from optimising. Walker compares it to trying to 'catch up' on food by fasting then bingeing — the body doesn't work that way.",
+          "quality": "poor"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "id": "w8c1",
+    "title": "Your Personal Sleep Protocol",
+    "description": "Write your personal sleep protocol — the trail map you'll carry forward. Include: your ideal bedtime, your non-negotiable wake time (same every day), your wind-down routine (start time and activities), your caffeine cutoff time, and one relaxation technique you'll use regularly. Put it somewhere you'll see it daily. This is not a set of rules imposed on you — it's a commitment you're making to your future self, based on eight weeks of knowledge and experience.",
+    "commitEffects": { "willpower": 5, "knowledge": 3 },
+    "deferEffects": { "willpower": -5 }
+  }
+}

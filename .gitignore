@@ -1,0 +1,12 @@
+# Game save state
+.sleep-trail-save.json
+state/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+*.swo
