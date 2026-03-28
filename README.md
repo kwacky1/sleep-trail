@@ -6,7 +6,13 @@ Guide your party of sleep companions — Energy, Focus, Mood, Immunity, and Memo
 
 ## How to Play
 
-This is a [Copilot CLI skill](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-cli-plugins). Install it by cloning this repo into your Copilot extensions directory, then use the commands below in any Copilot CLI session.
+1. Clone this repo
+2. Open the folder in [Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/copilot-cli), [VS Code with Copilot Chat](https://docs.github.com/en/copilot), or [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
+3. Run `/sleep-trail start`
+
+The game is a [project skill](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-cli-plugins) — it loads automatically when you open the workspace.
+
+> 💡 **Tip:** Add your location to your Copilot instructions (e.g. "Lives: Queensland, Australia") for localised flavour in scenarios and advice.
 
 ### Commands
 
