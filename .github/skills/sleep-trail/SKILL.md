@@ -1,3 +1,12 @@
+---
+name: Sleep Trail
+description: >
+  An 8-week interactive sleep improvement game inspired by Oregon Trail.
+  Guide your party of sleep companions to Restful Peak by making
+  evidence-based choices about your sleep habits.
+version: 1.0.0
+---
+
 # 🌙 Sleep Trail — Copilot CLI Skill
 
 > *"You have chosen to embark on the trail to Restful Peak. The journey is 8 weeks long. Your companions are restless. The night is young."*
